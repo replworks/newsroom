@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "service": "E2E Unpublish Service",
+    "slug": "e2e-1796803747534",
+    "version": "v1.5.0",
+    "title": "E2E Unpublish Service v1.5.0 출시 — 대시보드 내보내기 기능 추가",
+    "summary": "새로운 대시보드 내보내기 기능을 추가하고 예약 보고서의 안정성 문제를 수정한 v1.5.0을 출시했습니다.",
+    "date": "2026-12-09T08:09:14Z",
+    "url": "https://news.repl.net/e2e-1796803747534/v1.5.0/"
+  }
+]
