@@ -1,6 +1,6 @@
 ---
 import type { GetStaticPaths } from "astro";
-import { render } from "astro:content";
+import { renderMarkdown } from "../../../lib/markdown.ts";
 import Base from "../../../layouts/Base.astro";
 import {
   copyText,
@@ -20,9 +20,9 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { entry } = Astro.props;
-const { Content } = await render(entry);
 const base = import.meta.env.BASE_URL;
-const { title, service, version, date, corrected, summary } = entry.data;
+const { title, service, version, date, corrected, summary, body } = entry.data;
+const bodyHtml = renderMarkdown(body);
 const url = new URL(detailPath(base, toAnnouncement(entry)), Astro.site).href;
 const snsX = entry.data.sns?.x ?? "";
 const snsLinkedIn = entry.data.sns?.linkedin ?? "";
@@ -57,9 +57,7 @@ const copies = [
       )}
     </p>
     <p data-field="summary">{summary}</p>
-    <div data-field="body">
-      <Content />
-    </div>
+    <div data-field="body" set:html={bodyHtml} />
   </article>
   {(snsX !== "" || snsLinkedIn !== "") && (
     <div data-el="sns">

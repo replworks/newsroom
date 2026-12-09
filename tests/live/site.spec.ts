@@ -2,7 +2,15 @@ import { expect, test } from "@playwright/test";
 
 // E2E against the published newsroom site (https://news.repl.net).
 const SITE = "https://news.repl.net";
-const FEED_KEYS = ["date", "service", "summary", "title", "url", "version"];
+const FEED_KEYS = [
+  "date",
+  "service",
+  "slug",
+  "summary",
+  "title",
+  "url",
+  "version",
+];
 
 interface FeedEntry {
   service: string;

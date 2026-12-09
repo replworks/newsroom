@@ -1,0 +1,182 @@
+[
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.20.0",
+    "title": "Fixture Alpha title 20",
+    "summary": "Fixture Alpha summary 20",
+    "date": "2026-01-20T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.20.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.19.0",
+    "title": "Fixture Alpha title 19",
+    "summary": "Fixture Alpha summary 19",
+    "date": "2026-01-19T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.19.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.18.0",
+    "title": "Fixture Alpha title 18",
+    "summary": "Fixture Alpha summary 18",
+    "date": "2026-01-18T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.18.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.17.0",
+    "title": "Fixture Alpha title 17",
+    "summary": "Fixture Alpha summary 17",
+    "date": "2026-01-17T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.17.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.16.0",
+    "title": "Fixture Alpha title 16",
+    "summary": "Fixture Alpha summary 16",
+    "date": "2026-01-16T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.16.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.15.0",
+    "title": "Fixture Alpha title 15",
+    "summary": "Fixture Alpha summary 15",
+    "date": "2026-01-15T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.15.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.14.0",
+    "title": "Fixture Alpha title 14",
+    "summary": "Fixture Alpha summary 14",
+    "date": "2026-01-14T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.14.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.13.0",
+    "title": "Fixture Alpha title 13",
+    "summary": "Fixture Alpha summary 13",
+    "date": "2026-01-13T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.13.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.12.0",
+    "title": "Fixture Alpha title 12",
+    "summary": "Fixture Alpha summary 12",
+    "date": "2026-01-12T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.12.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.11.0",
+    "title": "Fixture Alpha title 11",
+    "summary": "Fixture Alpha summary 11",
+    "date": "2026-01-11T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.11.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.10.0",
+    "title": "Fixture Alpha title 10",
+    "summary": "Fixture Alpha summary 10",
+    "date": "2026-01-10T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.10.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.9.0",
+    "title": "Fixture Alpha title 09",
+    "summary": "Fixture Alpha summary 09",
+    "date": "2026-01-09T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.9.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.8.0",
+    "title": "Fixture Alpha title 08",
+    "summary": "Fixture Alpha summary 08",
+    "date": "2026-01-08T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.8.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.7.0",
+    "title": "Fixture Alpha title 07",
+    "summary": "Fixture Alpha summary 07",
+    "date": "2026-01-07T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.7.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.6.0",
+    "title": "Fixture Alpha title 06",
+    "summary": "Fixture Alpha summary 06",
+    "date": "2026-01-06T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.6.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.5.0",
+    "title": "Fixture Alpha title 05",
+    "summary": "Fixture Alpha summary 05",
+    "date": "2026-01-05T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.5.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.4.0",
+    "title": "Fixture Alpha title 04",
+    "summary": "Fixture Alpha summary 04",
+    "date": "2026-01-04T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.4.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.3.0",
+    "title": "Fixture Alpha title 03",
+    "summary": "Fixture Alpha summary 03",
+    "date": "2026-01-03T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.3.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.2.0",
+    "title": "Fixture Alpha title 02",
+    "summary": "Fixture Alpha summary 02",
+    "date": "2026-01-02T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.2.0/"
+  },
+  {
+    "service": "Fixture Alpha",
+    "slug": "fixture-alpha",
+    "version": "v0.1.0",
+    "title": "Fixture Alpha title 01",
+    "summary": "Fixture Alpha summary 01",
+    "date": "2026-01-01T09:00:00Z",
+    "url": "https://news.repl.net/fixture-alpha/v0.1.0/"
+  }
+]

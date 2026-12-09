@@ -1,8 +1,16 @@
 import { expect, test, type Page } from "@playwright/test";
 
-// Fixture: tests/fixtures/announcements (Fixture Alpha v0.1.0..v0.20.0, Fixture Beta v1.0.0).
+// Fixture: tests/fixtures/newsroom (Fixture Alpha v0.1.0..v0.20.0, Fixture Beta v1.0.0).
 const SITE = "https://news.repl.net";
-const FEED_KEYS = ["date", "service", "summary", "title", "url", "version"];
+const FEED_KEYS = [
+  "date",
+  "service",
+  "slug",
+  "summary",
+  "title",
+  "url",
+  "version",
+];
 
 async function entryDates(page: Page): Promise<number[]> {
   const values = await page
@@ -219,6 +227,7 @@ test.describe("newsroom feed", () => {
     );
     expect(feed[0]).toEqual({
       service: "Fixture Alpha",
+      slug: "fixture-alpha",
       version: "v0.20.0",
       title: "Fixture Alpha title 20",
       summary: "Fixture Alpha summary 20",
@@ -227,6 +236,7 @@ test.describe("newsroom feed", () => {
     });
     expect(feed.find((entry) => entry.service === "Fixture Beta")).toEqual({
       service: "Fixture Beta",
+      slug: "fixture-beta",
       version: "v1.0.0",
       title: "Fixture Beta title",
       summary: "Fixture Beta summary",
