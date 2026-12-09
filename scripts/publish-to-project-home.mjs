@@ -1,34 +1,13 @@
 // Publishes newsroom announcements to Project Home's /publish endpoint.
-// No new dependencies: Node 24 built-in fetch and a small frontmatter parser
-// for the Public Copy allow-list fields.
+// No new dependencies: Node 24 built-in fetch and the JSON newsroom files
+// in public/ written by Shipcast.
 
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const announcementsDir = path.join(root, "announcements");
-
-/** @returns {Record<string, string> | null} */
-export function parseFrontmatter(text) {
-  const match = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  if (!match) return null;
-  const out = {};
-  for (const line of match[1].split(/\r?\n/)) {
-    const colon = line.indexOf(":");
-    if (colon <= 0) continue;
-    const key = line.slice(0, colon).trim();
-    let value = line.slice(colon + 1).trim();
-    if (
-      (value.startsWith("'") && value.endsWith("'")) ||
-      (value.startsWith('"') && value.endsWith('"'))
-    ) {
-      value = value.slice(1, -1).replace(/''/g, "'").replace(/\\"/g, '"');
-    }
-    out[key] = value;
-  }
-  return out;
-}
+const announcementsDir = path.join(root, "public");
 
 /** @returns {Array<{slug: string; version: string; path: string}>} */
 export function announcementFiles() {
@@ -36,10 +15,10 @@ export function announcementFiles() {
   for (const slug of readdirSync(announcementsDir, { withFileTypes: true })) {
     if (!slug.isDirectory()) continue;
     for (const file of readdirSync(path.join(announcementsDir, slug.name))) {
-      if (!file.endsWith(".md")) continue;
+      if (!file.endsWith(".json") || !file.startsWith("v")) continue;
       files.push({
         slug: slug.name,
-        version: file.slice(0, -3),
+        version: file.slice(0, -5),
         path: path.join(announcementsDir, slug.name, file),
       });
     }
@@ -52,10 +31,9 @@ function itemsFor(productMap) {
   for (const file of announcementFiles()) {
     const product = productMap[file.slug];
     if (!product) continue;
-    const text = readFileSync(file.path, "utf8");
-    const data = parseFrontmatter(text);
+    const data = JSON.parse(readFileSync(file.path, "utf8"));
     if (!data?.title) continue;
-    const body = text.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, "").trim();
+    const body = String(data.body ?? "").trim();
     items.push({
       product,
       item: {

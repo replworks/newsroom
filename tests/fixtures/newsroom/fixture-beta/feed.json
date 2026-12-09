@@ -1,0 +1,11 @@
+[
+  {
+    "service": "Fixture Beta",
+    "slug": "fixture-beta",
+    "version": "v1.0.0",
+    "title": "Fixture Beta title",
+    "summary": "Fixture Beta summary",
+    "date": "2026-01-10T12:00:00Z",
+    "url": "https://news.repl.net/fixture-beta/v1.0.0/"
+  }
+]

@@ -1,7 +1,7 @@
 name: site
 
 # C12 Newsroom Site Builder: checks and builds on every pull request; on every change to main,
-# builds SCR-101, SCR-102, and the newsroom feed from the Public Copies and publishes them.
+# builds SCR-101, SCR-102, and the newsroom feed from the newsroom files and publishes them.
 # Deploy runs only after every check and the build pass, so a failed build leaves the
 # previously published site in place.
 

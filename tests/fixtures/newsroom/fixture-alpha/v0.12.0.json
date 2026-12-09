@@ -1,0 +1,14 @@
+{
+  "service": "Fixture Alpha",
+  "slug": "fixture-alpha",
+  "version": "v0.12.0",
+  "title": "Fixture Alpha title 12",
+  "summary": "Fixture Alpha summary 12",
+  "body": "Fixture Alpha body 12.",
+  "date": "2026-01-12T09:00:00Z",
+  "sns": {
+    "x": "",
+    "linkedin": ""
+  },
+  "url": "https://news.repl.net/fixture-alpha/v0.12.0/"
+}

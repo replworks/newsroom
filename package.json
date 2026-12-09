@@ -9,7 +9,7 @@
   },
   "scripts": {
     "build": "astro build",
-    "build:fixtures": "NEWSROOM_ANNOUNCEMENTS_DIR=tests/fixtures/announcements NEWSROOM_OUT_DIR=./dist-fixture astro build && NEWSROOM_ANNOUNCEMENTS_DIR=tests/fixtures/none NEWSROOM_OUT_DIR=./dist-empty astro build",
+    "build:fixtures": "NEWSROOM_PUBLIC_DIR=tests/fixtures/newsroom NEWSROOM_OUT_DIR=./dist-fixture astro build && NEWSROOM_PUBLIC_DIR=tests/fixtures/empty-newsroom NEWSROOM_OUT_DIR=./dist-empty astro build",
     "preview": "astro preview",
     "check": "astro check",
     "format": "prettier --write .",

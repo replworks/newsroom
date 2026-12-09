@@ -1,0 +1,14 @@
+{
+  "service": "Fixture Alpha",
+  "slug": "fixture-alpha",
+  "version": "v0.18.0",
+  "title": "Fixture Alpha title 18",
+  "summary": "Fixture Alpha summary 18",
+  "body": "Fixture Alpha body 18.",
+  "date": "2026-01-18T09:00:00Z",
+  "sns": {
+    "x": "",
+    "linkedin": ""
+  },
+  "url": "https://news.repl.net/fixture-alpha/v0.18.0/"
+}
