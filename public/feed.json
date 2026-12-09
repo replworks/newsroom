@@ -1,11 +1,11 @@
 [
   {
-    "service": "Manual Press",
-    "slug": "manual-press",
-    "version": "v0.6.0",
-    "title": "Manual Press v0.6.0 출시: 문서 생성과 배포의 혁신적 업데이트",
-    "summary": "최신 버전 v0.6.0으로 Manual Press가 더욱 강력하고 편리한 문서 배포 플랫폼으로 거듭났습니다.",
-    "date": "2026-10-27T14:08:40Z",
-    "url": "https://news.repl.net/manual-press/v0.6.0/"
+    "service": "E2E Publish Service",
+    "slug": "e2e-1796802520815",
+    "version": "v1.2.0",
+    "title": "E2E Publish Service v1.2.0 출시 — 대시보드 내보내기 기능 추가",
+    "summary": "새로운 대시보드 내보내기 기능을 추가하고 예약 리포트의 안정성 문제를 수정한 v1.2.0을 출시합니다.",
+    "date": "2026-12-09T07:48:47Z",
+    "url": "https://news.repl.net/e2e-1796802520815/v1.2.0/"
   }
 ]
