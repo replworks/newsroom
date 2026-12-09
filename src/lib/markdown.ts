@@ -95,3 +95,5 @@ export function renderMarkdown(body: string): string {
   flushList();
   return blocks.join("\n");
 }
+
+export const brokenProbe: number = "not a number";
