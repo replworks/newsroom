@@ -1,0 +1,11 @@
+[
+  {
+    "service": "E2E Publish Service",
+    "slug": "e2e-1796802667875",
+    "version": "v1.2.0",
+    "title": "E2E Publish Service v1.2.0 릴리스: 대시보드 내보내기 기능 추가 및 예약 보고서 안정성 개선",
+    "summary": "새로운 대시보드 내보내기 기능을 추가하고 예약 보고서에 영향을 주던 여러 안정성 문제를 수정했습니다.",
+    "date": "2026-12-09T07:51:13Z",
+    "url": "https://news.repl.net/e2e-1796802667875/v1.2.0/"
+  }
+]
