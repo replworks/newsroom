@@ -7,5 +7,14 @@
     "summary": "빌링키 기반 구독, 갱신·재시도·만료 처리, Blade/Inertia React 빌링키 등록 스텁을 추가한 v0.8.0입니다.",
     "date": "2026-11-17T20:20:46Z",
     "url": "https://news.repl.net/laravel-portone/v0.8.0/"
+  },
+  {
+    "service": "laravel-portone",
+    "slug": "laravel-portone",
+    "version": "v0.1.0",
+    "title": "laravel-portone v0.1.0 — PortOne V2 단일 결제 패키지 첫 공개",
+    "summary": "Laravel에서 PortOne V2 단일 결제를 Cashier 스타일로 다루는 패키지의 첫 릴리스입니다.",
+    "date": "2026-10-13T16:03:15Z",
+    "url": "https://news.repl.net/laravel-portone/v0.1.0/"
   }
 ]

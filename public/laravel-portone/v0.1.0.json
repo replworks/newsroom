@@ -1,0 +1,14 @@
+{
+  "service": "laravel-portone",
+  "slug": "laravel-portone",
+  "version": "v0.1.0",
+  "title": "laravel-portone v0.1.0 — PortOne V2 단일 결제 패키지 첫 공개",
+  "summary": "Laravel에서 PortOne V2 단일 결제를 Cashier 스타일로 다루는 패키지의 첫 릴리스입니다.",
+  "body": "laravel-portone v0.1.0을 공개합니다. 이 패키지는 Laravel 애플리케이션에서 PortOne V2 단일 결제를 Cashier 스타일 인터페이스로 처리합니다.\n\nBillable 트레이트를 추가하면 고객 등록, 결제 준비, 결제 완료, 환불, 결제 내역 조회 메서드를 모델에서 바로 사용할 수 있습니다. 결제 준비는 PortOne 호출 없이 PENDING 상태의 결제 레코드를 만들고, 결제 완료는 PortOne 조회 결과로 금액을 검증한 뒤 PAID로 전환합니다. 환불은 전액·부분 취소를 모두 지원합니다.\n\nPortOne 웹훅은 서명 검증 후 WebhookReceived 이벤트로 전달되며, 웹훅 처리 중에는 고객·결제 레코드를 변경하지 않습니다. 설정 파일, 마이그레이션, 체크아웃 스텁(뷰·스크립트·컨트롤러·라우트)을 vendor:publish 태그로 배포할 수 있고, 체크아웃 라우트는 자동 등록되지 않아 애플리케이션이 직접 포함해야 합니다.\n\nPHP 8.2 이상, Laravel 12 이상이 필요하며, 체크아웃 스크립트는 @portone/browser-sdk npm 패키지를 요구합니다. 구독과 정기 결제, PortOne V1 API는 지원 대상이 아닙니다.",
+  "date": "2026-10-13T16:03:15Z",
+  "sns": {
+    "x": "[laravel-portone] v0.1.0 — Laravel에서 PortOne V2 단일 결제를 Cashier 스타일로 다루는 패키지의 첫 릴리스입니다. Billable 트레이트, 결제 준비·완료·환불, 웹훅 이벤트, 체크아웃 스텁 배포를 포함합니다.",
+    "linkedin": "[laravel-portone] v0.1.0 — Laravel 애플리케이션에서 PortOne V2 단일 결제를 Cashier 스타일 인터페이스로 처리하는 패키지의 첫 릴리스입니다. Billable 트레이트 기반 고객·결제 관리, 금액 검증을 포함한 결제 완료, 전액·부분 환불, 서명 검증 웹훅 이벤트, vendor:publish로 배포되는 체크아웃 스텁을 제공합니다. PHP 8.2 이상과 Laravel 12 이상이 필요합니다."
+  },
+  "url": "https://news.repl.net/laravel-portone/v0.1.0/"
+}
