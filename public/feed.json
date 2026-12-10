@@ -11,6 +11,15 @@
   {
     "service": "laravel-portone",
     "slug": "laravel-portone",
+    "version": "v0.4.0",
+    "title": "laravel-portone v0.4.0 — 웹훅 결제 이벤트와 결제 ID 기반 완료 처리 추가",
+    "summary": "웹훅 결제 이벤트, 결제 ID만으로 완료 처리하는 서비스, 업그레이드에 안전한 마이그레이션 게시를 추가한 v0.4.0입니다.",
+    "date": "2026-10-15T16:28:24Z",
+    "url": "https://news.repl.net/laravel-portone/v0.4.0/"
+  },
+  {
+    "service": "laravel-portone",
+    "slug": "laravel-portone",
     "version": "v0.2.0",
     "title": "laravel-portone v0.2.0 — 방치된 결제 만료·정리와 체크아웃 스텁 개선",
     "summary": "방치된 PENDING 결제를 PortOne 조회로 만료 처리하고, 만료 기록을 보존 기간 후 정리하는 기능과 Workbench 샘플 쇼핑몰을 추가한 v0.2.0입니다.",
