@@ -1,0 +1,11 @@
+[
+  {
+    "service": "laravel-portone",
+    "slug": "laravel-portone",
+    "version": "v0.8.0",
+    "title": "laravel-portone v0.8.0 — 구독과 빌링키 등록 스텁 출시",
+    "summary": "빌링키 기반 구독, 갱신·재시도·만료 처리, Blade/Inertia React 빌링키 등록 스텁을 추가한 v0.8.0입니다.",
+    "date": "2026-11-17T20:20:46Z",
+    "url": "https://news.repl.net/laravel-portone/v0.8.0/"
+  }
+]
