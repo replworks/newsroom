@@ -1,0 +1,14 @@
+{
+  "service": "laravel-portone",
+  "slug": "laravel-portone",
+  "version": "v0.2.0",
+  "title": "laravel-portone v0.2.0 — 방치된 결제 만료·정리와 체크아웃 스텁 개선",
+  "summary": "방치된 PENDING 결제를 PortOne 조회로 만료 처리하고, 만료 기록을 보존 기간 후 정리하는 기능과 Workbench 샘플 쇼핑몰을 추가한 v0.2.0입니다.",
+  "body": "laravel-portone v0.2.0이 공개되었습니다. 이번 릴리스는 방치된 결제 관리와 체크아웃 스텁 개선에 초점을 맞췄습니다.\n\n먼저 방치된 PENDING 결제를 다루는 흐름이 추가되었습니다. `portone:expire-pending` 명령은 설정된 시간(기본 1440분)보다 오래된 PENDING 결제마다 큐 작업을 하나씩 큐에 넣고, PortOne에 직접 요청은 보내지 않습니다. 큐 작업은 실행 시점에 여전히 PENDING인 결제만 PortOne에 조회하고, 결제 완료와 금액 일치가 확인되면 PAID로, 미결제로 확인되면 EXPIRED로 표시합니다. EXPIRED 기록은 보존 기간(기본 90일)이 지나면 `model:prune`으로 삭제되며, PAID·PARTIALLY_CANCELLED·CANCELLED 기록은 삭제 대상에서 제외됩니다. 나중에 결제된 EXPIRED 기록은 `completePayment`로 완료 처리할 수 있습니다.\n\n체크아웃 스텁도 바뀌었습니다. 컨트롤러가 상품 조회를 통해 금액과 주문명을 결정하도록 바뀌었고, Workbench에 샘플 쇼핑몰이 추가되어 흐름을 바로 확인할 수 있습니다. Workbench에서는 만료 확인과 웹훅 완료 처리가 큐를 통해 동작합니다.\n\n문서와 테스트 기반도 정비되었습니다. 방치된 결제 조회 결과와 만료 정책이 문서에 명시되었고, 라이브 브라우저 체크아웃 테스트는 Orchestra Testbench Dusk로 옮겨졌으며, 라이브 검증 프로브는 `tests/` 밖으로 이동했습니다. 브라우저 SDK 프로브는 라우터로 실행 가능하도록 다시 검증되었고, README의 Vite 엔트리·예외·웹훅 안내도 수정되었습니다.\n\nCI 쪽에서는 Claude Code GitHub 워크플로가 도입되어 이슈 기반 PR 생성, 오프라인 검사 실행, 유지보수자 리뷰 요청 흐름이 갖춰졌고, 포크에서는 Claude와 Pages 워크플로가 건너뛰어집니다. @replworks-bot과 @claude[bot]이 첫 기여를 했습니다.",
+  "date": "2026-10-14T13:10:27Z",
+  "sns": {
+    "x": "[laravel-portone] v0.2.0 — 방치된 PENDING 결제를 PortOne 조회로 만료 처리하고, 만료 기록은 보존 기간 후 정리합니다. 체크아웃 스텁은 상품 조회 기반으로 바뀌었고 Workbench 샘플 쇼핑몰도 추가되었습니다.",
+    "linkedin": "[laravel-portone] v0.2.0 — 방치된 PENDING 결제를 PortOne 조회로 만료 처리하고, 만료 기록은 보존 기간 후 정리합니다. 체크아웃 스텁은 상품 조회 기반으로 바뀌었고 Workbench 샘플 쇼핑몰도 추가되었습니다."
+  },
+  "url": "https://news.repl.net/laravel-portone/v0.2.0/"
+}

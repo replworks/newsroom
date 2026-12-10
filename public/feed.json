@@ -11,6 +11,15 @@
   {
     "service": "laravel-portone",
     "slug": "laravel-portone",
+    "version": "v0.2.0",
+    "title": "laravel-portone v0.2.0 — 방치된 결제 만료·정리와 체크아웃 스텁 개선",
+    "summary": "방치된 PENDING 결제를 PortOne 조회로 만료 처리하고, 만료 기록을 보존 기간 후 정리하는 기능과 Workbench 샘플 쇼핑몰을 추가한 v0.2.0입니다.",
+    "date": "2026-10-14T13:10:27Z",
+    "url": "https://news.repl.net/laravel-portone/v0.2.0/"
+  },
+  {
+    "service": "laravel-portone",
+    "slug": "laravel-portone",
     "version": "v0.1.0",
     "title": "laravel-portone v0.1.0 — PortOne V2 단일 결제 패키지 첫 공개",
     "summary": "Laravel에서 PortOne V2 단일 결제를 Cashier 스타일로 다루는 패키지의 첫 릴리스입니다.",
