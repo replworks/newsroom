@@ -11,6 +11,15 @@
   {
     "service": "laravel-portone",
     "slug": "laravel-portone",
+    "version": "v0.6.0",
+    "title": "laravel-portone v0.6.0 — 모바일 PG 창을 위한 단일 리다이렉트 결제 흐름",
+    "summary": "PC와 모바일에서 하나의 리다이렉트 흐름으로 PortOne 결제 창을 여는 체크아웃 스텁을 도입한 v0.6.0입니다.",
+    "date": "2026-10-16T22:16:20Z",
+    "url": "https://news.repl.net/laravel-portone/v0.6.0/"
+  },
+  {
+    "service": "laravel-portone",
+    "slug": "laravel-portone",
     "version": "v0.4.0",
     "title": "laravel-portone v0.4.0 — 웹훅 결제 이벤트와 결제 ID 기반 완료 처리 추가",
     "summary": "웹훅 결제 이벤트, 결제 ID만으로 완료 처리하는 서비스, 업그레이드에 안전한 마이그레이션 게시를 추가한 v0.4.0입니다.",

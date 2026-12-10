@@ -1,0 +1,14 @@
+{
+  "service": "laravel-portone",
+  "slug": "laravel-portone",
+  "version": "v0.6.0",
+  "title": "laravel-portone v0.6.0 — 모바일 PG 창을 위한 단일 리다이렉트 결제 흐름",
+  "summary": "PC와 모바일에서 하나의 리다이렉트 흐름으로 PortOne 결제 창을 여는 체크아웃 스텁을 도입한 v0.6.0입니다.",
+  "body": "laravel-portone v0.6.0은 모바일 PG 결제 창을 위한 단일 리다이렉트 체크아웃 흐름을 도입했습니다.\n\n이번 릴리스의 체크아웃 스텁은 redirectUrl과 forceRedirect를 사용해 PC와 모바일에서 동일한 리다이렉트 흐름으로 결제를 진행합니다.\n\n결제가 끝나면 브라우저는 redirectUrl로 돌아오고, 완료 액션이 서버에서 결제를 검증합니다.\n\n강제 리다이렉트 흐름에 대한 문서도 함께 갱신되었습니다.\n\n기존 체크아웃 스텁을 사용 중이라면 vendor:publish로 스텁을 다시 게시해 변경된 흐름을 반영하시기 바랍니다.",
+  "date": "2026-10-16T22:16:20Z",
+  "sns": {
+    "x": "[laravel-portone] v0.6.0 — 모바일 PG 결제 창을 위한 단일 리다이렉트 체크아웃 흐름을 도입했습니다. PC와 모바일이 같은 리다이렉트 흐름으로 결제를 진행합니다.",
+    "linkedin": "[laravel-portone] v0.6.0 — 모바일 PG 결제 창을 위한 단일 리다이렉트 체크아웃 흐름을 도입했습니다. redirectUrl과 forceRedirect로 PC와 모바일이 동일한 흐름을 사용하며, 강제 리다이렉트 흐름 문서도 갱신되었습니다."
+  },
+  "url": "https://news.repl.net/laravel-portone/v0.6.0/"
+}
