@@ -200,6 +200,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.18.0",
+    "title": "Repl.net v2.18.0 릴리스 — 아이디어 발굴부터 피치 작성까지 프롬프트 정비",
+    "summary": "아이디어 발굴·생성·피치 작성 프롬프트를 새로 추가하고 다듬었으며, 문서 작성 규칙과 제품 명세 프롬프트의 경계를 명확히 한 Repl.net v2.18.0이 공개되었습니다.",
+    "date": "2026-10-07T03:34:08Z",
+    "url": "https://news.repl.net/repl-net/v2.18.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.17.0",
     "title": "Repl.net v2.17.0 릴리스 — ARCHITECTURE.md 생성 가이드라인 명확화",
     "summary": "ARCHITECTURE.md 생성 가이드라인을 더 명확하고 완전하게 다듬은 Repl.net v2.17.0이 공개되었습니다.",
