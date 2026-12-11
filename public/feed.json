@@ -200,6 +200,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.7.0",
+    "title": "Repl.net v2.7.0 릴리스 — WIFI Note·REPL Works·ClayTube 링크와 쇼케이스 카드 그리드 추가",
+    "summary": "WIFI Note, REPL Works, ClayTube 서비스의 웹사이트 링크를 추가하고 쇼케이스를 카드 그리드로 개편한 Repl.net v2.7.0이 공개되었습니다.",
+    "date": "2026-10-02T14:18:41Z",
+    "url": "https://news.repl.net/repl-net/v2.7.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.6.0",
     "title": "Repl.net v2.6.0 릴리스 — 홈페이지 메시지 명확성 및 구조 개선",
     "summary": "홈페이지 메시지를 더 명확하고 구조적으로 다듬은 Repl.net v2.6.0이 공개되었습니다.",
