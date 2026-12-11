@@ -108,6 +108,15 @@
     "url": "https://news.repl.net/imageforge/v1.2.0/"
   },
   {
+    "service": "Repl.net",
+    "slug": "repl-net",
+    "version": "v2.23.0",
+    "title": "Repl.net v2.23.0 릴리스 — 소스 문서 접근성 개선과 도구 디렉터리 정비",
+    "summary": "소스 문서 접근 방식을 개선하고 도구 디렉터리 내용을 최신 상태로 정리한 Repl.net v2.23.0이 공개되었습니다.",
+    "date": "2026-10-18T17:45:21Z",
+    "url": "https://news.repl.net/repl-net/v2.23.0/"
+  },
+  {
     "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.11.0",
