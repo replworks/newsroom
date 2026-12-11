@@ -1,10 +1,65 @@
 ---
+import appleTouchIcon from "../assets/apple-touch-icon.png";
+import faviconIco from "../assets/favicon.ico";
+import faviconSvg from "../assets/favicon.svg";
+import ogImageAsset from "../assets/og-image.png";
+import siteLogo from "../assets/android-chrome-512x512.png";
+
 interface Props {
   title: string;
-  og?: { title: string; description: string; url: string };
+  description?: string;
+  og?: {
+    title: string;
+    description: string;
+    url: string;
+    type?: "article" | "website";
+  };
+  publishedTime?: string;
 }
 
-const { title, og } = Astro.props;
+const { title, og, publishedTime, description: descriptionProp } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const site = Astro.site ?? new URL("https://news.repl.net");
+const canonical = og?.url ?? new URL(Astro.url.pathname, site).href;
+const description =
+  og?.description ??
+  descriptionProp ??
+  "Shipcast로 게시된 서비스들의 릴리스 공지를 한곳에 모았습니다.";
+const ogTitle = og?.title ?? title;
+const ogType = og?.type ?? (publishedTime ? "article" : "website");
+const ogImage = new URL(ogImageAsset.src, site).href;
+const jsonLd = publishedTime
+  ? {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      headline: ogTitle,
+      description,
+      datePublished: publishedTime,
+      mainEntityOfPage: canonical,
+      publisher: {
+        "@type": "Organization",
+        name: "Shipcast",
+        logo: {
+          "@type": "ImageObject",
+          url: new URL(siteLogo.src, site).href,
+        },
+      },
+    }
+  : {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "Shipcast Newsroom",
+      url: site.href,
+      inLanguage: "ko",
+      publisher: {
+        "@type": "Organization",
+        name: "Shipcast",
+        logo: {
+          "@type": "ImageObject",
+          url: new URL(siteLogo.src, site).href,
+        },
+      },
+    };
 ---
 
 <!doctype html>
@@ -13,16 +68,32 @@ const { title, og } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
-    {og && (
-      <>
-        <meta name="description" content={og.description} />
-        <meta property="og:type" content="article" />
-        <meta property="og:title" content={og.title} />
-        <meta property="og:description" content={og.description} />
-        <meta property="og:url" content={og.url} />
-        <link rel="canonical" href={og.url} />
-      </>
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content="Shipcast Newsroom" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content={ogTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Shipcast Newsroom" />
+    {publishedTime && (
+      <meta property="article:published_time" content={publishedTime} />
     )}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={ogTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="theme-color" content="#6d28d9" />
+    <link rel="icon" href={faviconSvg.src} type="image/svg+xml" />
+    <link rel="icon" href={faviconIco} sizes="32x32" type="image/x-icon" />
+    <link rel="apple-touch-icon" href={appleTouchIcon.src} sizes="180x180" />
+    <link rel="manifest" href={`${base}site.webmanifest`} />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     <style is:inline>
       :root {
         --ink: #1d1d1f;

@@ -33,7 +33,11 @@ const copies = [
 ].filter((copy) => copy.text !== "");
 ---
 
-<Base title={title} og={{ title, description: summary, url }}>
+<Base
+  title={title}
+  og={{ title, description: summary, url, type: "article" }}
+  publishedTime={date}
+>
   <a data-el="EL-108" href={base}>
     ‹ All announcements
   </a>

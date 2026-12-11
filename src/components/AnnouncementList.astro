@@ -23,9 +23,21 @@ const heading =
   slug === undefined
     ? "Newsroom"
     : (services.find((service) => service.slug === slug)?.name ?? slug);
+const pageTitle =
+  slug === undefined ? "Newsroom — Shipcast" : `${heading} — Newsroom`;
+const description =
+  slug === undefined
+    ? "Shipcast로 게시된 서비스들의 릴리스 공지를 한곳에 모았습니다."
+    : `${heading}의 릴리스 공지 목록입니다.`;
+const site = Astro.site ?? new URL("https://news.repl.net");
+const canonical = new URL(listPath(base, slug, page), site).href;
 ---
 
-<Base title={heading}>
+<Base
+  title={pageTitle}
+  description={description}
+  og={{ title: pageTitle, description, url: canonical, type: "website" }}
+>
   <h1>{heading}</h1>
 
   <nav data-el="EL-100" aria-label="Service filter">

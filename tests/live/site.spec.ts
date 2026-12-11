@@ -36,6 +36,23 @@ test("HTTP redirects to HTTPS", async ({ request }) => {
   expect(response.headers()["location"]).toBe(`${SITE}/`);
 });
 
+test("robots.txt, sitemap.xml, icons, and manifest are served", async ({
+  request,
+}) => {
+  const robots = await request.get("/robots.txt");
+  expect(robots.status()).toBe(200);
+  expect(await robots.text()).toContain(`Sitemap: ${SITE}/sitemap.xml`);
+
+  const sitemap = await request.get("/sitemap.xml");
+  expect(sitemap.status()).toBe(200);
+  expect(await sitemap.text()).toContain(`<loc>${SITE}/</loc>`);
+
+  const manifest = await request.get("/site.webmanifest");
+  expect(manifest.status()).toBe(200);
+  const body = (await manifest.json()) as { name: string };
+  expect(body.name).toBe("Shipcast Newsroom");
+});
+
 test("newsroom feed: every entry has the six fields, newest first", async ({
   request,
 }) => {
@@ -101,6 +118,7 @@ test("SCR-102 of the newest published announcement", async ({
     entry.summary,
   );
   await expect(meta("og:url")).toHaveAttribute("content", entry.url);
+  await expect(meta("og:image")).toHaveAttribute("content", /og-image/);
   await page.locator('[data-el="EL-107"]').click();
   await expect(page).toHaveURL(`${SITE}/`);
 });
