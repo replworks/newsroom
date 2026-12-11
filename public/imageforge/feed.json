@@ -2,6 +2,15 @@
   {
     "service": "이미지포지",
     "slug": "imageforge",
+    "version": "v2.3.0",
+    "title": "이미지포지 v2.3.0 릴리스 — 생태계 카드에 Next.js ImageForge 추가 및 PNG 썸네일 적용",
+    "summary": "생태계 카드 목록에 Next.js ImageForge를 추가하고 썸네일을 PNG로 교체한 v2.3.0이 공개되었습니다.",
+    "date": "2026-11-08T17:41:23Z",
+    "url": "https://news.repl.net/imageforge/v2.3.0/"
+  },
+  {
+    "service": "이미지포지",
+    "slug": "imageforge",
     "version": "v2.2.0",
     "title": "이미지포지 v2.2.0 릴리스 — 계정별 서비스 레지스트리와 서비스 피드 도입",
     "summary": "운영자가 대시보드에서 자신의 서비스를 직접 등록·관리하고, img-proxy가 공유 비밀 피드로 그 매핑을 읽어가도록 한 v2.2.0이 공개되었습니다.",

@@ -1,0 +1,14 @@
+{
+  "service": "이미지포지",
+  "slug": "imageforge",
+  "version": "v2.3.0",
+  "title": "이미지포지 v2.3.0 릴리스 — 생태계 카드에 Next.js ImageForge 추가 및 PNG 썸네일 적용",
+  "summary": "생태계 카드 목록에 Next.js ImageForge를 추가하고 썸네일을 PNG로 교체한 v2.3.0이 공개되었습니다.",
+  "body": "이미지포지 v2.3.0이 공개되었습니다.\n\n이번 릴리스에서는 생태계 카드에 Next.js ImageForge 항목이 추가되었습니다.\n\n또한 생태계 카드의 썸네일이 PNG 형식으로 교체되었습니다.\n\n이번 변경은 콘텐츠 추가와 썸네일 형식 교체에 한정되며, 이미지 프록시나 대시보드 동작에는 변화가 없습니다.",
+  "date": "2026-11-08T17:41:23Z",
+  "sns": {
+    "x": "[이미지포지] v2.3.0 — 생태계 카드에 Next.js ImageForge를 추가하고 썸네일을 PNG로 교체했습니다.",
+    "linkedin": "[이미지포지] v2.3.0 — 생태계 카드에 Next.js ImageForge 항목을 추가하고 썸네일을 PNG 형식으로 교체한 릴리스입니다."
+  },
+  "url": "https://news.repl.net/imageforge/v2.3.0/"
+}
