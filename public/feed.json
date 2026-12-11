@@ -18,7 +18,7 @@
     "url": "https://news.repl.net/re-mail/v0.1.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.12.0",
     "title": "Wifinote v1.12.0 릴리스 — FrankenPHP·PHP 8.5 기반 도커 이미지와 Coolify 릴리스 배포",
@@ -27,7 +27,7 @@
     "url": "https://news.repl.net/wifinote/v1.12.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.11.0",
     "title": "Wifinote v1.11.0 릴리스 — 템플릿 검색과 대시보드·주문 관리 개선",
@@ -36,7 +36,7 @@
     "url": "https://news.repl.net/wifinote/v1.11.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.10.0",
     "title": "Wifinote v1.10.0 릴리스 — 단일 WiFi Note 화면과 /wifinotes·/my URL 정리",
@@ -45,7 +45,7 @@
     "url": "https://news.repl.net/wifinote/v1.10.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.9.0",
     "title": "Wifinote v1.9.0 릴리스 — laravel-portone v0.6 업그레이드",
@@ -54,7 +54,7 @@
     "url": "https://news.repl.net/wifinote/v1.9.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.8.0",
     "title": "Wifinote v1.8.0 릴리스 — 홈·템플릿·결제 화면 반응형 레이아웃 개선",
@@ -63,7 +63,7 @@
     "url": "https://news.repl.net/wifinote/v1.8.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.7.0",
     "title": "Wifinote v1.7.0 릴리스 — PortOne 결제 기반 유료 템플릿 구매 기능 도입",
@@ -72,7 +72,7 @@
     "url": "https://news.repl.net/wifinote/v1.7.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.6.0",
     "title": "Wifinote v1.6.0 릴리스 — Laravel 13 기반 재구축과 T-001~T-029 기능 완성",
@@ -81,7 +81,7 @@
     "url": "https://news.repl.net/wifinote/v1.6.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.5.0",
     "title": "Wifinote v1.5.0 릴리스 — 템플릿 팩 가져오기와 동적 이미지 렌더링 추가",
@@ -90,7 +90,16 @@
     "url": "https://news.repl.net/wifinote/v1.5.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "이미지포지",
+    "slug": "imageforge",
+    "version": "v0.1.0",
+    "title": "이미지포지 v0.1.0 릴리스 — 랜딩 페이지와 캐시 퍼지 도구를 갖춘 첫 버전",
+    "summary": "이미지포지의 첫 릴리스로, 랜딩 페이지와 운영자용 캐시 퍼지 도구, 헬스 체크, 컨테이너 배포 환경이 포함되었습니다.",
+    "date": "2026-10-08T15:54:58Z",
+    "url": "https://news.repl.net/imageforge/v0.1.0/"
+  },
+  {
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.4.0",
     "title": "Wifinote v1.4.0 릴리스 — 푸터와 이용약관 문구 정비",
@@ -99,7 +108,7 @@
     "url": "https://news.repl.net/wifinote/v1.4.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.3.0",
     "title": "Wifinote v1.3.0 릴리스 — 약관 페이지 개편 및 마케팅 수신 동의 기능 추가",
@@ -108,7 +117,7 @@
     "url": "https://news.repl.net/wifinote/v1.3.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.2.0",
     "title": "Wifinote v1.2.0 릴리스 — Docker 배포 지원과 Coolify 자동 배포 워크플로 추가",
@@ -117,7 +126,7 @@
     "url": "https://news.repl.net/wifinote/v1.2.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.1.0",
     "title": "Wifinote v1.1.0 릴리스 — 소셜 로그인, 이메일 인증, 새 템플릿 추가",
@@ -126,7 +135,7 @@
     "url": "https://news.repl.net/wifinote/v1.1.0/"
   },
   {
-    "service": "Wifinote",
+    "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.0.0",
     "title": "Wifinote v1.0.0 정식 릴리스 — 와이파이 QR 노트를 만들고 인쇄하세요",
