@@ -200,6 +200,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.14.0",
+    "title": "Repl.net v2.14.0 릴리스 — '리플웍스' 표기 통일과 AGENTS.md·기술 스택 예시 문서 보강",
+    "summary": "레이아웃과 프롬프트 제목에 '리플웍스' 표기를 일관되게 반영하고, AGENTS.md와 기술 스택 예시 및 사이드바 설정 문서를 보강한 Repl.net v2.14.0이 공개되었습니다.",
+    "date": "2026-10-04T16:06:35Z",
+    "url": "https://news.repl.net/repl-net/v2.14.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.13.0",
     "title": "Repl.net v2.13.0 릴리스 — 헤더·히어로 레이아웃 정비와 오픈 그래프 이미지 생성 추가",
     "summary": "헤더와 히어로 컴포넌트의 레이아웃을 다듬고, 레이아웃에 오픈 그래프 이미지 생성을 연동한 Repl.net v2.13.0이 공개되었습니다.",
