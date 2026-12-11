@@ -1,0 +1,14 @@
+{
+  "service": "Repl.net",
+  "slug": "repl-net",
+  "version": "v2.28.0",
+  "title": "Repl.net v2.28.0 릴리스 — 쇼케이스에 nherd 추가와 ai-issue 사이트 연결",
+  "summary": "쇼케이스에 nherd를 추가하고 ai-issue 사이트를 연결한 Repl.net v2.28.0이 공개되었습니다.",
+  "body": "Repl.net v2.28.0이 공개되었습니다.\n이번 릴리스에서는 쇼케이스에 nherd를 추가하고 ai-issue 사이트를 연결했습니다.\n쇼케이스는 실제 도입 사례를 보여 주는 공간으로, 새 프로젝트가 더해져 REPL Works를 적용한 사례가 한 곳에서 확인됩니다.\nai-issue는 REPL Works의 도구 중 하나로, 이번 연결로 도구와 쇼케이스 사이의 이동이 이어집니다.\n자세한 변경 내역은 릴리스 노트에서 확인할 수 있습니다.",
+  "date": "2026-10-30T18:13:07Z",
+  "sns": {
+    "x": "[Repl.net] v2.28.0 — 쇼케이스에 nherd를 추가하고 ai-issue 사이트를 연결했습니다.",
+    "linkedin": "[Repl.net] v2.28.0 — 쇼케이스에 nherd를 추가하고 ai-issue 사이트를 연결했습니다. 실제 도입 사례가 한 곳에서 이어집니다."
+  },
+  "url": "https://news.repl.net/repl-net/v2.28.0/"
+}
