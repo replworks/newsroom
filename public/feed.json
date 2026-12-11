@@ -2,6 +2,15 @@
   {
     "service": "Re:Mail",
     "slug": "re-mail",
+    "version": "v0.2.0",
+    "title": "Re:Mail v0.2.0 릴리스 — 한국어 UI와 디자인 브리프 적용, 루트 랜딩 페이지 추가",
+    "summary": "모든 화면과 메시지를 한국어로 표시하고 디자인 브리프를 적용했으며, 루트 주소에 제품 소개 랜딩 페이지를 추가한 v0.2.0이 공개되었습니다.",
+    "date": "2026-12-07T07:51:50Z",
+    "url": "https://news.repl.net/re-mail/v0.2.0/"
+  },
+  {
+    "service": "Re:Mail",
+    "slug": "re-mail",
     "version": "v0.1.0",
     "title": "Re:Mail v0.1.0 릴리스 — AWS SES 연결부터 발송 도메인 관리·테스트 발송까지 갖춘 첫 버전",
     "summary": "테넌트별 OIDC로 AWS 계정을 연결하고 SES 발송 설정, 샌드박스 수신자 관리, 프로덕션 액세스 신청, 테스트 발송까지 제품 안에서 처리하는 v0.1.0이 공개되었습니다.",
