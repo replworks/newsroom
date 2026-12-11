@@ -29,6 +29,15 @@
   {
     "service": "이미지포지",
     "slug": "imageforge",
+    "version": "v2.0.0",
+    "title": "이미지포지 v2.0.0 릴리스 — 자체 계정·세션 로그인 도입으로 Cloudflare Access 제거",
+    "summary": "운영자 콘솔 인증을 애플리케이션 소유의 계정 데이터베이스와 세션 기반 회원가입·로그인·로그아웃으로 전환하고, 퍼지 콘솔을 /console로 옮긴 v2.0.0이 공개되었습니다.",
+    "date": "2026-11-01T16:49:56Z",
+    "url": "https://news.repl.net/imageforge/v2.0.0/"
+  },
+  {
+    "service": "이미지포지",
+    "slug": "imageforge",
     "version": "v1.3.0",
     "title": "이미지포지 v1.3.0 릴리스 — Vite 개발 서버 연동과 Astro 통합 추가",
     "summary": "Vite 개발 서버에서 if.repl.test 도메인 사용을 허용하고, 생태계 통합으로 Astro를 추가한 v1.3.0이 공개되었습니다.",
