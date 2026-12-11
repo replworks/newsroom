@@ -200,6 +200,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.10.0",
+    "title": "Repl.net v2.10.0 릴리스 — 사이트맵과 내비게이션 링크를 개선한 푸터 레이아웃",
+    "summary": "푸터의 사이트맵과 내비게이션 링크 구조를 개선해 사이트 탐색을 더 쉽게 만든 Repl.net v2.10.0이 공개되었습니다.",
+    "date": "2026-10-02T18:46:06Z",
+    "url": "https://news.repl.net/repl-net/v2.10.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.9.0",
     "title": "Repl.net v2.9.0 릴리스 — 용어를 한국어로 정리하고 문서·컴포넌트 명확성 개선",
     "summary": "대화형 AI·실행형 AI 용어를 한국어로 통일하고, 프로젝트 용어에 맞춰 문서와 컴포넌트의 명확성을 높인 Repl.net v2.9.0이 공개되었습니다.",
