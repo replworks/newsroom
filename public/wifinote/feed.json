@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.3.0",
+    "title": "Wifinote v1.3.0 릴리스 — 약관 페이지 개편 및 마케팅 수신 동의 기능 추가",
+    "summary": "법적 고지 페이지를 정비하고 마케팅 정보 수신 동의 기능을 더한 v1.3.0이 공개되었습니다.",
+    "date": "2026-09-23T06:50:19Z",
+    "url": "https://news.repl.net/wifinote/v1.3.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.2.0",
     "title": "Wifinote v1.2.0 릴리스 — Docker 배포 지원과 Coolify 자동 배포 워크플로 추가",
     "summary": "Docker 이미지 빌드와 환경 변수 복호화 엔트리포인트, Coolify 릴리스 배포 워크플로를 담은 v1.2.0이 공개되었습니다.",
