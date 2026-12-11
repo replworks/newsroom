@@ -56,6 +56,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.34.0",
+    "title": "Repl.net v2.34.0 릴리스 — 에이전트 스킬 공개와 설치 안내 문서화",
+    "summary": "에이전트 스킬을 공개하고 설치 코드 블록의 가로 스크롤을 정리하며 repl skills sync 설치 방법을 문서화한 Repl.net v2.34.0이 공개되었습니다.",
+    "date": "2026-11-17T20:27:35Z",
+    "url": "https://news.repl.net/repl-net/v2.34.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.33.0",
     "title": "Repl.net v2.33.0 릴리스 — 에이전트 문서에 서브세션 오케스트레이션·프로브 경로 규칙 추가",
     "summary": "에이전트 문서에 서브세션 오케스트레이션과 프로브 경로 규칙을 추가하고, 취약한 개발용 전이 의존성을 덮어쓰도록 고친 Repl.net v2.33.0이 공개되었습니다.",
