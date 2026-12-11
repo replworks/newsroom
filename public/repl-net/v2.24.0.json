@@ -1,0 +1,14 @@
+{
+  "service": "Repl.net",
+  "slug": "repl-net",
+  "version": "v2.24.0",
+  "title": "Repl.net v2.24.0 릴리스 — Herd 도메인 개발 서버 허용과 ImageForge 썸네일 추가",
+  "summary": "Astro 개발 서버를 Herd 도메인으로 접근할 수 있게 하고, 쇼케이스에 ImageForge 썸네일을 추가한 Repl.net v2.24.0이 공개되었습니다.",
+  "body": "Repl.net v2.24.0이 공개되었습니다.\n\n이번 릴리스에서는 Astro 개발 서버를 Herd 도메인을 통해 사용할 수 있도록 허용했습니다.\n\n쇼케이스에는 ImageForge 썸네일을 추가했습니다.\n\n이번 릴리스부터 replworks-bot이 첫 기여자로 참여했습니다.",
+  "date": "2026-10-20T07:21:38Z",
+  "sns": {
+    "x": "[Repl.net] v2.24.0 — Herd 도메인 개발 서버 허용과 ImageForge 썸네일 추가. Astro 개발 서버를 Herd 도메인으로 열고, 쇼케이스에 ImageForge 썸네일을 더했습니다.",
+    "linkedin": "[Repl.net] v2.24.0 — Herd 도메인 개발 서버 허용과 ImageForge 썸네일 추가. Astro 개발 서버를 Herd 도메인을 통해 사용할 수 있게 했고, 쇼케이스에 ImageForge 썸네일을 추가했습니다. replworks-bot의 첫 기여도 함께 시작되었습니다."
+  },
+  "url": "https://news.repl.net/repl-net/v2.24.0/"
+}
