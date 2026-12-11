@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.40.0",
+    "title": "Repl.net v2.40.0 릴리스 — repl 스킬 동기화와 Shipcast 쇼케이스 공개",
+    "summary": "repl 스킬을 동기화해 추가하고 Shipcast를 쇼케이스에 공개해 첫 번째로 소개한 Repl.net v2.40.0이 공개되었습니다.",
+    "date": "2026-12-11T03:26:47Z",
+    "url": "https://news.repl.net/repl-net/v2.40.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.38.0",
     "title": "Repl.net v2.38.0 릴리스 — AGENTS.md에 repl과 repl task로 명명된 작업 읽기 요건 추가",
     "summary": "AGENTS.md 문서에서 repl과 repl task를 사용해 명명된 작업을 읽도록 요구하는 내용을 추가한 Repl.net v2.38.0이 공개되었습니다.",
