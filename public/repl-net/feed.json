@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.30.0",
+    "title": "Repl.net v2.30.0 릴리스 — 쇼케이스에 REPL WMS 공개와 8개 프로젝트 소개",
+    "summary": "쇼케이스에 REPL WMS를 추가하고 8개 프로젝트를 소개하도록 정리한 Repl.net v2.30.0이 공개되었습니다.",
+    "date": "2026-11-04T04:08:37Z",
+    "url": "https://news.repl.net/repl-net/v2.30.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.29.0",
     "title": "Repl.net v2.29.0 릴리스 — 에이전트 서브세션 오케스트레이션 지침 문서화",
     "summary": "에이전트용 서브세션 오케스트레이션 지침과 프로브 경로 섹션을 문서에 추가한 Repl.net v2.29.0이 공개되었습니다.",

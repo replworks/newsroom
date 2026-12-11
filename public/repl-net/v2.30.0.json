@@ -1,0 +1,14 @@
+{
+  "service": "Repl.net",
+  "slug": "repl-net",
+  "version": "v2.30.0",
+  "title": "Repl.net v2.30.0 릴리스 — 쇼케이스에 REPL WMS 공개와 8개 프로젝트 소개",
+  "summary": "쇼케이스에 REPL WMS를 추가하고 8개 프로젝트를 소개하도록 정리한 Repl.net v2.30.0이 공개되었습니다.",
+  "body": "Repl.net v2.30.0이 공개되었습니다.\n\n이번 릴리스에서는 쇼케이스에 REPL WMS를 새로 공개하고, 홈페이지에서 소개하는 프로젝트를 8개로 정리했습니다.\n\n함께 배포 워크플로에서 setup-node의 npm 캐시 설정을 비활성화해 배포 과정의 불필요한 캐시 의존을 줄였습니다.\n\nREPL Works는 완료 후 수정과 개선까지 프로젝트가 흐트러지지 않게 하는 문서 방법론이며, 쇼케이스는 실제 채택 사례를 보여주는 자리입니다.",
+  "date": "2026-11-04T04:08:37Z",
+  "sns": {
+    "x": "[Repl.net] v2.30.0 — 쇼케이스에 REPL WMS를 공개하고 8개 프로젝트를 소개하도록 정리했습니다.",
+    "linkedin": "[Repl.net] v2.30.0 — 쇼케이스에 REPL WMS를 공개하고 8개 프로젝트를 소개하도록 정리했습니다. 배포 워크플로에서는 setup-node의 npm 캐시 설정을 비활성화했습니다."
+  },
+  "url": "https://news.repl.net/repl-net/v2.30.0/"
+}
