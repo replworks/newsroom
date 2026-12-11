@@ -254,6 +254,15 @@
   {
     "service": "Repl cli",
     "slug": "repl-cli",
+    "version": "v0.4.0",
+    "title": "Repl cli v0.4.0 릴리스 — init에서 헬퍼 스크립트 설치·동기화와 사람이 편집하는 문서 파일 생성",
+    "summary": "init 실행 시 ask-human 헬퍼 스크립트를 설치·동기화하고, 사람이 직접 편집하는 IDEAS.md와 PITCHING_SCRIPT.md를 생성하는 Repl cli v0.4.0이 공개되었습니다.",
+    "date": "2026-10-23T09:33:53Z",
+    "url": "https://news.repl.net/repl-cli/v0.4.0/"
+  },
+  {
+    "service": "Repl cli",
+    "slug": "repl-cli",
     "version": "v0.3.0",
     "title": "Repl cli v0.3.0 릴리스 — 에이전트 모드별 ask-human 스크립트 관리와 재사용 가능한 CI 워크플로 도입",
     "summary": "init·sync에서 선택한 문서 모드에 따라 ask-human 헬퍼 스크립트를 설치·제거하고, CI 워크플로를 재사용 가능하게 만들고 크로스 컴파일 검사를 추가한 Repl cli v0.3.0이 공개되었습니다.",
