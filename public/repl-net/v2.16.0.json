@@ -1,0 +1,14 @@
+{
+  "service": "Repl.net",
+  "slug": "repl-net",
+  "version": "v2.16.0",
+  "title": "Repl.net v2.16.0 릴리스 — 쇼케이스 프로젝트 정보 갱신과 기술 스택 문서 정리",
+  "summary": "쇼케이스에 Cool Restore를 추가하고 Wifi Note 표기를 정리했으며, 기술 스택 문서를 더 명확하게 다듬은 Repl.net v2.16.0이 공개되었습니다.",
+  "body": "Repl.net v2.16.0이 공개되었습니다.\n\n이번 릴리스에서는 REPL Works 웹사이트의 MDX 콘텐츠를 갱신했습니다.\n\n쇼케이스 프로젝트 정보를 최신 내용으로 다듬고, Wifi Note 항목을 wifinote로 교체했습니다.\n\n쇼케이스에 Cool Restore 프로젝트를 새로 추가했습니다.\n\n기술 스택 문서는 더 명확하고 구체적인 설명이 되도록 정리했습니다.\n\nREPL Works는 완료 후 수정과 개선까지 프로젝트가 흐트러지지 않게 하는 문서 방법론이며, 이번 릴리스는 그 방법론을 소개하는 웹사이트의 콘텐츠를 보강합니다.",
+  "date": "2026-10-05T15:40:01Z",
+  "sns": {
+    "x": "[Repl.net] v2.16.0 — 쇼케이스 프로젝트 정보 갱신과 기술 스택 문서 정리 릴리스입니다. Cool Restore 프로젝트를 쇼케이스에 추가하고 Wifi Note 표기를 wifinote로 정리했으며, 기술 스택 문서를 더 명확하게 다듬었습니다.",
+    "linkedin": "[Repl.net] v2.16.0 — 쇼케이스 프로젝트 정보 갱신과 기술 스택 문서 정리 릴리스입니다. 쇼케이스에 Cool Restore 프로젝트를 추가하고 Wifi Note 항목을 wifinote로 교체했으며, 기술 스택 문서를 더 명확하고 구체적인 설명이 되도록 정리했습니다. REPL Works 웹사이트의 콘텐츠를 한층 보강한 업데이트입니다."
+  },
+  "url": "https://news.repl.net/repl-net/v2.16.0/"
+}
