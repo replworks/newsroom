@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.4.0",
+    "title": "Repl.net v2.4.0 릴리스 — 문서 정비와 사이트 콘텐츠 개편",
+    "summary": "README 구조를 정리하고 구현 준비도·기술 스택 프롬프트를 추가한 Repl.net v2.4.0이 공개되었습니다.",
+    "date": "2026-10-01T17:16:15Z",
+    "url": "https://news.repl.net/repl-net/v2.4.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.3.0",
     "title": "Repl.net v2.3.0 릴리스 — Google Analytics 삽입",
     "summary": "Google Analytics를 삽입한 Repl.net v2.3.0이 공개되었습니다.",
