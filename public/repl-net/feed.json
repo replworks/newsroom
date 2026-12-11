@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.17.0",
+    "title": "Repl.net v2.17.0 릴리스 — ARCHITECTURE.md 생성 가이드라인 명확화",
+    "summary": "ARCHITECTURE.md 생성 가이드라인을 더 명확하고 완전하게 다듬은 Repl.net v2.17.0이 공개되었습니다.",
+    "date": "2026-10-06T01:48:00Z",
+    "url": "https://news.repl.net/repl-net/v2.17.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.16.0",
     "title": "Repl.net v2.16.0 릴리스 — 쇼케이스 프로젝트 정보 갱신과 기술 스택 문서 정리",
     "summary": "쇼케이스에 Cool Restore를 추가하고 Wifi Note 표기를 정리했으며, 기술 스택 문서를 더 명확하게 다듬은 Repl.net v2.16.0이 공개되었습니다.",
