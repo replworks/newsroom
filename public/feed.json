@@ -63,6 +63,15 @@
     "url": "https://news.repl.net/imageforge/v2.3.0/"
   },
   {
+    "service": "Repl.net",
+    "slug": "repl-net",
+    "version": "v2.31.0",
+    "title": "Repl.net v2.31.0 릴리스 — 에이전트 문서에 관찰(Observations) 섹션 추가",
+    "summary": "에이전트용 문서에 관찰 섹션을 추가해 작업 중 발견한 내용을 기록하도록 정리한 Repl.net v2.31.0이 공개되었습니다.",
+    "date": "2026-11-05T15:55:51Z",
+    "url": "https://news.repl.net/repl-net/v2.31.0/"
+  },
+  {
     "service": "이미지포지",
     "slug": "imageforge",
     "version": "v2.2.0",
