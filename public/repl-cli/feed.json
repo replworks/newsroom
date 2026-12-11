@@ -2,6 +2,15 @@
   {
     "service": "Repl cli",
     "slug": "repl-cli",
+    "version": "v0.9.0",
+    "title": "Repl cli v0.9.0 릴리스 — repl task 명령으로 지정한 작업과 참조 정의를 한 번에 조회",
+    "summary": "지정한 작업 ID의 정의 발췌와 그 작업이 참조하는 식별자의 정의를 함께 출력하는 repl task 명령이 추가된 Repl cli v0.9.0이 공개되었습니다.",
+    "date": "2026-12-03T18:34:21Z",
+    "url": "https://news.repl.net/repl-cli/v0.9.0/"
+  },
+  {
+    "service": "Repl cli",
+    "slug": "repl-cli",
     "version": "v0.8.0",
     "title": "Repl cli v0.8.0 릴리스 — repl next와 repl show로 필요한 정의만 골라 읽는 범위 한정 문서 조회 도입",
     "summary": "다음 작업과 그 작업이 참조하는 식별자의 정의 발췌만 출력하는 repl next와, 지정한 식별자의 정의를 보여주는 repl show가 추가된 Repl cli v0.8.0이 공개되었습니다.",
