@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.2.0",
+    "title": "Repl.net v2.2.0 릴리스 — 웹사이트 UI/UX 리뉴얼 및 모바일 레이아웃 개선",
+    "summary": "웹사이트 UI/UX를 리뉴얼하고 모바일 레이아웃을 전체 너비로 변경한 Repl.net v2.2.0이 공개되었습니다.",
+    "date": "2026-06-12T21:40:49Z",
+    "url": "https://news.repl.net/repl-net/v2.2.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.1.0",
     "title": "Repl.net v2.1.0 릴리스 — 홈 페이지 포지셔닝 검토 반영",
     "summary": "홈 페이지의 포지셔닝을 검토하고 다듬은 Repl.net v2.1.0이 공개되었습니다.",
