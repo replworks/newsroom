@@ -92,6 +92,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.27.0",
+    "title": "Repl.net v2.27.0 릴리스 — nherd·Cool Restore·ManualPress 공개와 푸터 링크 추가",
+    "summary": "도구 페이지에 nherd와 Cool Restore를 공개하고 쇼케이스에 ManualPress를 더한 Repl.net v2.27.0이 공개되었습니다.",
+    "date": "2026-10-29T16:23:58Z",
+    "url": "https://news.repl.net/repl-net/v2.27.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.26.0",
     "title": "Repl.net v2.26.0 릴리스 — AGENTS 자동 실행 문서 페이지 통합",
     "summary": "AGENTS 자동 실행 관련 문서 페이지를 하나로 통합해 문서 구조를 정리한 Repl.net v2.26.0이 공개되었습니다.",

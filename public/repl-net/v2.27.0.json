@@ -1,0 +1,14 @@
+{
+  "service": "Repl.net",
+  "slug": "repl-net",
+  "version": "v2.27.0",
+  "title": "Repl.net v2.27.0 릴리스 — nherd·Cool Restore·ManualPress 공개와 푸터 링크 추가",
+  "summary": "도구 페이지에 nherd와 Cool Restore를 공개하고 쇼케이스에 ManualPress를 더한 Repl.net v2.27.0이 공개되었습니다.",
+  "body": "Repl.net v2.27.0이 공개되었습니다.\n\n이번 릴리스에서는 문서 검토용 프롬프트를 정리했습니다.\n\nask-human 스크립트에 실행 권한을 부여했습니다.\n\n도구 페이지에 nherd를 공개했습니다.\n\n도구 페이지에 Cool Restore를 공개했습니다.\n\n푸터에 nherd와 Manual Press 링크를 추가했습니다.\n\n쇼케이스에 ManualPress를 공개했습니다.\n\nREPL Works는 완료 후 수정과 개선까지 프로젝트가 흐트러지지 않게 하는 문서 방법론이며, 이번 릴리스는 도구와 쇼케이스 콘텐츠를 함께 확장한 업데이트입니다.",
+  "date": "2026-10-29T16:23:58Z",
+  "sns": {
+    "x": "[Repl.net] v2.27.0 — 도구 페이지에 nherd와 Cool Restore를 공개하고 쇼케이스에 ManualPress를 더했습니다. 푸터에는 nherd와 Manual Press 링크를 추가했습니다.",
+    "linkedin": "[Repl.net] v2.27.0 — 도구 페이지에 nherd와 Cool Restore를 공개하고 쇼케이스에 ManualPress를 더했습니다. 푸터에는 nherd와 Manual Press 링크를 추가했으며, 문서 검토용 프롬프트를 정리하고 ask-human 스크립트에 실행 권한을 부여했습니다."
+  },
+  "url": "https://news.repl.net/repl-net/v2.27.0/"
+}
