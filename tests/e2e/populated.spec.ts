@@ -212,6 +212,120 @@ test.describe("SCR-102 Announcement Detail", () => {
   });
 });
 
+test.describe("SEO metadata, icons, sitemap", () => {
+  test("SCR-101 list pages carry description, canonical, and OG tags", async ({
+    page,
+  }) => {
+    const meta = (property: string) =>
+      page.locator(`meta[property="${property}"]`);
+    await page.goto("/");
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute(
+      "content",
+      /Shipcast/,
+    );
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      `${SITE}/`,
+    );
+    await expect(meta("og:type")).toHaveAttribute("content", "website");
+    await expect(meta("og:title")).toHaveAttribute(
+      "content",
+      "Newsroom — Shipcast",
+    );
+    await expect(meta("og:url")).toHaveAttribute("content", `${SITE}/`);
+
+    await page.goto("/fixture-beta/");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      `${SITE}/fixture-beta/`,
+    );
+    await expect(meta("og:title")).toHaveAttribute(
+      "content",
+      "Fixture Beta — Newsroom",
+    );
+
+    await page.goto("/page/2/");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      `${SITE}/page/2/`,
+    );
+  });
+
+  test("SCR-102 carries article metadata, a large-image card, and JSON-LD", async ({
+    page,
+  }) => {
+    await page.goto("/fixture-beta/v1.0.0/");
+    const meta = (property: string) =>
+      page.locator(`meta[property="${property}"]`);
+    await expect(meta("og:type")).toHaveAttribute("content", "article");
+    await expect(meta("article:published_time")).toHaveAttribute(
+      "content",
+      "2026-01-10T12:00:00Z",
+    );
+    await expect(meta("og:image")).toHaveAttribute("content", /og-image/);
+    await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
+      "content",
+      "summary_large_image",
+    );
+    const jsonLd = JSON.parse(
+      (await page
+        .locator('script[type="application/ld+json"]')
+        .textContent()) ?? "{}",
+    ) as Record<string, unknown>;
+    expect(jsonLd["@type"]).toBe("NewsArticle");
+    expect(jsonLd["headline"]).toBe("Fixture Beta title");
+    expect(jsonLd["datePublished"]).toBe("2026-01-10T12:00:00Z");
+  });
+
+  test("icon links and the web manifest resolve", async ({ page, request }) => {
+    await page.goto("/");
+    const hrefs = await page
+      .locator(
+        'link[rel="icon"], link[rel="apple-touch-icon"], link[rel="manifest"]',
+      )
+      .evaluateAll((nodes) =>
+        nodes.map((node) => node.getAttribute("href") ?? ""),
+      );
+    expect(hrefs.length).toBeGreaterThanOrEqual(4);
+    for (const href of hrefs) {
+      const response = await request.get(href);
+      expect(response.status(), href).toBe(200);
+    }
+    const manifest = (await (
+      await request.get("/site.webmanifest")
+    ).json()) as { name: string; icons: unknown[] };
+    expect(manifest.name).toBe("Shipcast Newsroom");
+    expect(manifest.icons).toHaveLength(3);
+  });
+
+  test("robots.txt allows crawling and points at sitemap.xml", async ({
+    request,
+  }) => {
+    const response = await request.get("/robots.txt");
+    expect(response.status()).toBe(200);
+    const body = await response.text();
+    expect(body).toContain("User-agent: *");
+    expect(body).toContain("Allow: /");
+    expect(body).toContain(`Sitemap: ${SITE}/sitemap.xml`);
+  });
+
+  test("sitemap.xml lists list and detail pages with lastmod", async ({
+    request,
+  }) => {
+    const response = await request.get("/sitemap.xml");
+    expect(response.status()).toBe(200);
+    const body = await response.text();
+    // Home, page 2, 2 service lists, and 21 announcement details.
+    expect(body.match(/<url>/g)).toHaveLength(25);
+    expect(body).toContain(`<loc>${SITE}/</loc>`);
+    expect(body).toContain(`<loc>${SITE}/fixture-beta/</loc>`);
+    expect(body).toContain(`<loc>${SITE}/page/2/</loc>`);
+    expect(body).toContain(
+      `<loc>${SITE}/fixture-beta/v1.0.0/</loc><lastmod>2026-01-10</lastmod>`,
+    );
+  });
+});
+
 test.describe("newsroom feed", () => {
   test("contains every public announcement, newest first, with the six fields", async ({
     request,
@@ -284,6 +398,8 @@ test("every internal link resolves under https://news.repl.net", async ({
       queue.push(resolved.pathname);
     }
   }
-  // 21 SCR-102, SCR-101 for all (2 pages) and 2 services, and the feed.
-  expect(seen.size).toBe(26);
+  // 21 SCR-102, SCR-101 for all (2 pages) and 2 services, the feed, and the
+  // icon/manifest links from <head> (favicon.svg, favicon.ico,
+  // apple-touch-icon.png, site.webmanifest).
+  expect(seen.size).toBe(30);
 });
