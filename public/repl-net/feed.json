@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.32.0",
+    "title": "Repl.net v2.32.0 릴리스 — 제품 명세·아키텍처·정체성 확인 프롬프트 정비",
+    "summary": "제품 명세 프롬프트의 질문 중단 조건과 아키텍처 설계 프롬프트의 범위·해결 규칙을 다듬고, 정체성 확인 템플릿에서 작성자와 커미터를 분리한 Repl.net v2.32.0이 공개되었습니다.",
+    "date": "2026-11-10T13:16:35Z",
+    "url": "https://news.repl.net/repl-net/v2.32.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.31.0",
     "title": "Repl.net v2.31.0 릴리스 — 에이전트 문서에 관찰(Observations) 섹션 추가",
     "summary": "에이전트용 문서에 관찰 섹션을 추가해 작업 중 발견한 내용을 기록하도록 정리한 Repl.net v2.31.0이 공개되었습니다.",
