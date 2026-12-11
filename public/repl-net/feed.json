@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.19.0",
+    "title": "Repl.net v2.19.0 릴리스 — TASK_GENERATION_PROMPT에 상세 범위와 작업 규칙 추가",
+    "summary": "TASK_GENERATION_PROMPT에 작업 범위와 작업 규칙을 더 상세히 담아 작업 계획 품질을 높인 Repl.net v2.19.0이 공개되었습니다.",
+    "date": "2026-10-07T13:18:18Z",
+    "url": "https://news.repl.net/repl-net/v2.19.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.18.0",
     "title": "Repl.net v2.18.0 릴리스 — 아이디어 발굴부터 피치 작성까지 프롬프트 정비",
     "summary": "아이디어 발굴·생성·피치 작성 프롬프트를 새로 추가하고 다듬었으며, 문서 작성 규칙과 제품 명세 프롬프트의 경계를 명확히 한 Repl.net v2.18.0이 공개되었습니다.",

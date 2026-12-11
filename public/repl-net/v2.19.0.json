@@ -1,0 +1,14 @@
+{
+  "service": "Repl.net",
+  "slug": "repl-net",
+  "version": "v2.19.0",
+  "title": "Repl.net v2.19.0 릴리스 — TASK_GENERATION_PROMPT에 상세 범위와 작업 규칙 추가",
+  "summary": "TASK_GENERATION_PROMPT에 작업 범위와 작업 규칙을 더 상세히 담아 작업 계획 품질을 높인 Repl.net v2.19.0이 공개되었습니다.",
+  "body": "Repl.net v2.19.0이 공개되었습니다.\n이번 릴리스에서는 TASK_GENERATION_PROMPT에 상세한 범위와 작업 규칙을 추가했습니다.\n작업 계획 단계에서 AI가 더 명확한 기준으로 작업을 나누도록 돕습니다.\n프로젝트 문서와 프롬프트를 함께 쓰는 REPL Works 방식에 맞춰 작업 생성 프롬프트를 보강한 변경입니다.",
+  "date": "2026-10-07T13:18:18Z",
+  "sns": {
+    "x": "[Repl.net] v2.19.0 — TASK_GENERATION_PROMPT에 상세 범위와 작업 규칙을 추가해 작업 계획 품질을 높였습니다.",
+    "linkedin": "[Repl.net] v2.19.0 — TASK_GENERATION_PROMPT에 상세 범위와 작업 규칙을 추가해 작업 계획 품질을 높였습니다."
+  },
+  "url": "https://news.repl.net/repl-net/v2.19.0/"
+}
