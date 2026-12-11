@@ -200,6 +200,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.12.0",
+    "title": "Repl.net v2.12.0 릴리스 — 모바일 검색 아이콘과 내비게이션 컴포넌트 통합",
+    "summary": "모바일 검색 아이콘을 추가하고 데스크톱·모바일 내비게이션을 통합했으며 카드 테두리와 사이드바를 개선한 Repl.net v2.12.0이 공개되었습니다.",
+    "date": "2026-10-04T01:10:24Z",
+    "url": "https://news.repl.net/repl-net/v2.12.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.11.0",
     "title": "Repl.net v2.11.0 릴리스 — 버튼 스타일 정비와 프롬프트 관리 기능 강화",
     "summary": "버튼 스타일을 일관되게 다듬고 프롬프트 관리 기능을 강화한 Repl.net v2.11.0이 공개되었습니다.",
