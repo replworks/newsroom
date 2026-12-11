@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.20.0",
+    "title": "Repl.net v2.20.0 릴리스 — 쇼케이스에 ImageForge 추가, ClayTube 정리",
+    "summary": "쇼케이스에 ImageForge 프로젝트와 관련 문서를 추가하고 ClayTube 프로젝트 및 관련 문서를 제거한 Repl.net v2.20.0이 공개되었습니다.",
+    "date": "2026-10-09T15:19:48Z",
+    "url": "https://news.repl.net/repl-net/v2.20.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.19.0",
     "title": "Repl.net v2.19.0 릴리스 — TASK_GENERATION_PROMPT에 상세 범위와 작업 규칙 추가",
     "summary": "TASK_GENERATION_PROMPT에 작업 범위와 작업 규칙을 더 상세히 담아 작업 계획 품질을 높인 Repl.net v2.19.0이 공개되었습니다.",

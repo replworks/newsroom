@@ -171,6 +171,15 @@
     "url": "https://news.repl.net/wifinote/v1.5.0/"
   },
   {
+    "service": "Repl.net",
+    "slug": "repl-net",
+    "version": "v2.20.0",
+    "title": "Repl.net v2.20.0 릴리스 — 쇼케이스에 ImageForge 추가, ClayTube 정리",
+    "summary": "쇼케이스에 ImageForge 프로젝트와 관련 문서를 추가하고 ClayTube 프로젝트 및 관련 문서를 제거한 Repl.net v2.20.0이 공개되었습니다.",
+    "date": "2026-10-09T15:19:48Z",
+    "url": "https://news.repl.net/repl-net/v2.20.0/"
+  },
+  {
     "service": "이미지포지",
     "slug": "imageforge",
     "version": "v1.0.0",
