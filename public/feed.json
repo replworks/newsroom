@@ -92,6 +92,15 @@
   {
     "service": "이미지포지",
     "slug": "imageforge",
+    "version": "v0.2.0",
+    "title": "이미지포지 v0.2.0 릴리스 — ARM64 이미지 배포와 새 랜딩 페이지, 퍼지 접근 보호",
+    "summary": "QEMU·Docker Buildx로 ARM64 이미지 배포를 준비하고, 랜딩 페이지를 새로 단장했으며, 퍼지 기능에 신원 확인과 보호 경로를 적용한 v0.2.0이 공개되었습니다.",
+    "date": "2026-10-08T18:12:09Z",
+    "url": "https://news.repl.net/imageforge/v0.2.0/"
+  },
+  {
+    "service": "이미지포지",
+    "slug": "imageforge",
     "version": "v0.1.0",
     "title": "이미지포지 v0.1.0 릴리스 — 랜딩 페이지와 캐시 퍼지 도구를 갖춘 첫 버전",
     "summary": "이미지포지의 첫 릴리스로, 랜딩 페이지와 운영자용 캐시 퍼지 도구, 헬스 체크, 컨테이너 배포 환경이 포함되었습니다.",
