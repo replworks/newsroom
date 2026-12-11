@@ -2,6 +2,15 @@
   {
     "service": "Repl cli",
     "slug": "repl-cli",
+    "version": "v0.6.0",
+    "title": "Repl cli v0.6.0 릴리스 — repl skills sync 명령으로 다섯 개 Agent Skills 설치·갱신",
+    "summary": "프로젝트 디렉터리에 다섯 개 Agent Skills를 게시된 원본 그대로 설치하고 갱신하는 repl skills sync 명령이 추가된 Repl cli v0.6.0이 공개되었습니다.",
+    "date": "2026-11-17T20:39:25Z",
+    "url": "https://news.repl.net/repl-cli/v0.6.0/"
+  },
+  {
+    "service": "Repl cli",
+    "slug": "repl-cli",
     "version": "v0.5.0",
     "title": "Repl cli v0.5.0 릴리스 — sync가 AGENTS.md의 프레임워크 블록을 보존하고 macOS 검증 추가",
     "summary": "sync 실행 시 AGENTS.md에 있는 프레임워크별 보존 블록을 그대로 유지하고, 유지보수 변경에 대한 macOS 검증을 CI에 추가한 Repl cli v0.5.0이 공개되었습니다.",

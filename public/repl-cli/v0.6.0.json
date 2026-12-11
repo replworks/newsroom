@@ -1,0 +1,14 @@
+{
+  "service": "Repl cli",
+  "slug": "repl-cli",
+  "version": "v0.6.0",
+  "title": "Repl cli v0.6.0 릴리스 — repl skills sync 명령으로 다섯 개 Agent Skills 설치·갱신",
+  "summary": "프로젝트 디렉터리에 다섯 개 Agent Skills를 게시된 원본 그대로 설치하고 갱신하는 repl skills sync 명령이 추가된 Repl cli v0.6.0이 공개되었습니다.",
+  "body": "Repl cli v0.6.0이 공개되었습니다.\n\n이번 릴리스에는 `repl skills sync` 명령이 추가되었습니다.\n\n`repl skills sync`는 다섯 개 Agent Skills의 스킬 파일을 각각의 게시 URL에서 내려받아 `.claude/skills/<name>/SKILL.md` 경로에 바이트 단위로 동일하게 저장합니다.\n\n모든 스킬 파일은 하나라도 쓰기 전에 다섯 개 전부를 먼저 내려받으며, 내려받은 바이트와 내용이 같은 스킬 파일은 수정하지 않습니다.\n\n실행 결과는 스킬마다 한 줄씩 스킬 이름, 프로젝트 디렉터리 기준 상대 경로, 생성·교체·최신 상태 여부를 출력합니다.\n\n쓰기 도중 실패하면 첫 실패 지점에서 멈추고 실행 오류를 보고하며, 그 전에 설치된 스킬은 그대로 남고 함께 보고됩니다.\n\n이 명령은 다섯 개 스킬 URL 외의 네트워크 자원에 접근하지 않고, 다섯 개 스킬 파일과 그 상위 디렉터리 외의 파일은 쓰지 않습니다.\n\n또한 `repl skills sync`를 제외한 모든 명령은 `.claude/` 아래의 어떤 것도 생성·수정·삭제하지 않습니다.\n\n자세한 내용은 릴리스 노트에서 확인할 수 있습니다.",
+  "date": "2026-11-17T20:39:25Z",
+  "sns": {
+    "x": "[Repl cli] v0.6.0 — repl skills sync 명령이 추가되었습니다. 다섯 개 Agent Skills를 게시된 원본 그대로 .claude/skills/ 아래에 설치하고, 내용이 같은 파일은 건드리지 않으며, 스킬마다 결과를 한 줄씩 출력합니다.",
+    "linkedin": "[Repl cli] v0.6.0 — repl skills sync 명령이 추가되었습니다. 다섯 개 Agent Skills의 스킬 파일을 각각의 게시 URL에서 내려받아 .claude/skills/<name>/SKILL.md에 바이트 단위로 동일하게 저장하고, 내용이 같은 파일은 수정하지 않습니다. 실행 결과는 스킬마다 이름·상대 경로·생성/교체/최신 여부를 한 줄씩 출력하며, 쓰기 실패 시 첫 실패 지점에서 멈추고 그 전에 설치된 스킬을 보고합니다."
+  },
+  "url": "https://news.repl.net/repl-cli/v0.6.0/"
+}

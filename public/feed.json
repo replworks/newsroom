@@ -108,6 +108,15 @@
     "url": "https://news.repl.net/repl-net/v2.35.0/"
   },
   {
+    "service": "Repl cli",
+    "slug": "repl-cli",
+    "version": "v0.6.0",
+    "title": "Repl cli v0.6.0 릴리스 — repl skills sync 명령으로 다섯 개 Agent Skills 설치·갱신",
+    "summary": "프로젝트 디렉터리에 다섯 개 Agent Skills를 게시된 원본 그대로 설치하고 갱신하는 repl skills sync 명령이 추가된 Repl cli v0.6.0이 공개되었습니다.",
+    "date": "2026-11-17T20:39:25Z",
+    "url": "https://news.repl.net/repl-cli/v0.6.0/"
+  },
+  {
     "service": "Repl.net",
     "slug": "repl-net",
     "version": "v2.34.0",
