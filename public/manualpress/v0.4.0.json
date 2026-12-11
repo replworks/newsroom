@@ -1,0 +1,14 @@
+{
+  "service": "메뉴얼프레스(Manualpress)",
+  "slug": "manualpress",
+  "version": "v0.4.0",
+  "title": "메뉴얼프레스 v0.4.0 릴리스 — APP_URL·ORIGINAL_URL 동작 개선과 default_doc 버그 수정",
+  "summary": "APP_URL과 ORIGINAL_URL의 동작을 다듬고 default_doc 관련 버그를 고쳤으며 Replacer 정리를 반영한 메뉴얼프레스 v0.4.0이 공개되었습니다.",
+  "body": "메뉴얼프레스 v0.4.0이 공개되었습니다.\n\n이번 릴리스에서는 APP_URL과 ORIGINAL_URL의 기능이 개선되었습니다.\n\n또한 default_doc과 관련된 잘못된 동작을 수정했습니다.\n\n아울러 Replacer들이 올바르게 정리되었습니다.",
+  "date": "2024-04-07T06:33:50Z",
+  "sns": {
+    "x": "[메뉴얼프레스(Manualpress)] v0.4.0 — APP_URL·ORIGINAL_URL 동작 개선과 default_doc 버그 수정, Replacer 정리를 담아 v0.4.0을 공개했습니다.",
+    "linkedin": "[메뉴얼프레스(Manualpress)] v0.4.0 — APP_URL과 ORIGINAL_URL의 기능을 다듬고 default_doc 관련 버그를 수정했으며 Replacer 정리를 반영한 v0.4.0을 공개했습니다."
+  },
+  "url": "https://news.repl.net/manualpress/v0.4.0/"
+}
