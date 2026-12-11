@@ -200,6 +200,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.6.0",
+    "title": "Repl.net v2.6.0 릴리스 — 홈페이지 메시지 명확성 및 구조 개선",
+    "summary": "홈페이지 메시지를 더 명확하고 구조적으로 다듬은 Repl.net v2.6.0이 공개되었습니다.",
+    "date": "2026-10-02T13:40:52Z",
+    "url": "https://news.repl.net/repl-net/v2.6.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.5.0",
     "title": "Repl.net v2.5.0 릴리스 — 최신 UI와 명확해진 콘텐츠",
     "summary": "UI 컴포넌트와 레이아웃을 현대적으로 개편하고 콘텐츠와 제목을 명확하게 다듬은 Repl.net v2.5.0이 공개되었습니다.",
