@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.29.0",
+    "title": "Repl.net v2.29.0 릴리스 — 에이전트 서브세션 오케스트레이션 지침 문서화",
+    "summary": "에이전트용 서브세션 오케스트레이션 지침과 프로브 경로 섹션을 문서에 추가한 Repl.net v2.29.0이 공개되었습니다.",
+    "date": "2026-11-01T07:31:44Z",
+    "url": "https://news.repl.net/repl-net/v2.29.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.28.0",
     "title": "Repl.net v2.28.0 릴리스 — 쇼케이스에 nherd 추가와 ai-issue 사이트 연결",
     "summary": "쇼케이스에 nherd를 추가하고 ai-issue 사이트를 연결한 Repl.net v2.28.0이 공개되었습니다.",
