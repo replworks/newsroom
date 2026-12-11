@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.0.0",
+    "title": "Repl.net v2.0.0 릴리스 — AI 네이티브 제품 개발 프레임워크로 웹사이트 전면 개편",
+    "summary": "AI 네이티브 제품 개발 프레임워크를 중심으로 웹사이트를 재구축하고 주요 콘텐츠를 검토한 Repl.net v2.0.0이 공개되었습니다.",
+    "date": "2026-06-12T15:55:09Z",
+    "url": "https://news.repl.net/repl-net/v2.0.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v1.4.0",
     "title": "Repl.net v1.4.0 릴리스 — LONG_CONTEXT를 AI_MEMORY로 이름 변경",
     "summary": "파일명 LONG_CONTEXT를 AI_MEMORY로 변경한 Repl.net v1.4.0이 공개되었습니다.",
