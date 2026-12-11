@@ -56,6 +56,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.38.0",
+    "title": "Repl.net v2.38.0 릴리스 — AGENTS.md에 repl과 repl task로 명명된 작업 읽기 요건 추가",
+    "summary": "AGENTS.md 문서에서 repl과 repl task를 사용해 명명된 작업을 읽도록 요구하는 내용을 추가한 Repl.net v2.38.0이 공개되었습니다.",
+    "date": "2026-12-03T18:46:38Z",
+    "url": "https://news.repl.net/repl-net/v2.38.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.37.0",
     "title": "Repl.net v2.37.0 릴리스 — 디자인 브리프와 자유 레이아웃 템플릿 추가",
     "summary": "명세를 바탕으로 디자인 브리프와 자유 레이아웃 템플릿을 문서에 추가한 Repl.net v2.37.0이 공개되었습니다.",
