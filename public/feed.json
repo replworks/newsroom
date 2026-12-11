@@ -1,5 +1,14 @@
 [
   {
+    "service": "Re:Mail",
+    "slug": "re-mail",
+    "version": "v0.1.0",
+    "title": "Re:Mail v0.1.0 릴리스 — AWS SES 연결부터 발송 도메인 관리·테스트 발송까지 갖춘 첫 버전",
+    "summary": "테넌트별 OIDC로 AWS 계정을 연결하고 SES 발송 설정, 샌드박스 수신자 관리, 프로덕션 액세스 신청, 테스트 발송까지 제품 안에서 처리하는 v0.1.0이 공개되었습니다.",
+    "date": "2026-12-06T20:47:13Z",
+    "url": "https://news.repl.net/re-mail/v0.1.0/"
+  },
+  {
     "service": "Wifinote",
     "slug": "wifinote",
     "version": "v1.12.0",
