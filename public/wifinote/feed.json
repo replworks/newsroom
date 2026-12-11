@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.10.0",
+    "title": "Wifinote v1.10.0 릴리스 — 단일 WiFi Note 화면과 /wifinotes·/my URL 정리",
+    "summary": "저장 노트를 WiFi Note 화면으로 통합하고 /wifinotes, /my URL 체계를 도입한 v1.10.0이 공개되었습니다.",
+    "date": "2026-10-18T04:23:21Z",
+    "url": "https://news.repl.net/wifinote/v1.10.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.9.0",
     "title": "Wifinote v1.9.0 릴리스 — laravel-portone v0.6 업그레이드",
     "summary": "PortOne 연동 패키지를 v0.6으로 올린 v1.9.0이 공개되었습니다.",

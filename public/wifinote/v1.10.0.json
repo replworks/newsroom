@@ -1,0 +1,14 @@
+{
+  "service": "Wifinote",
+  "slug": "wifinote",
+  "version": "v1.10.0",
+  "title": "Wifinote v1.10.0 릴리스 — 단일 WiFi Note 화면과 /wifinotes·/my URL 정리",
+  "summary": "저장 노트를 WiFi Note 화면으로 통합하고 /wifinotes, /my URL 체계를 도입한 v1.10.0이 공개되었습니다.",
+  "body": "Wifinote v1.10.0이 공개되었습니다.\n\n이번 릴리스에서는 대시보드의 통계 카드와 최근 목록의 템플릿 상세 표시를 더 간결하게 다듬었습니다.\n\n저장된 노트 화면을 WiFi Note 화면으로 통합하고 URL 정리를 함께 계획했습니다.\n\n그 결과 WiFi Note 화면이 하나로 정리되고 /wifinotes, /my URL 체계가 적용되었습니다.\n\n기존에 저장 노트와 WiFi Note로 나뉘어 있던 화면을 오가던 흐름이 하나의 WiFi Note 화면으로 합쳐집니다.",
+  "date": "2026-10-18T04:23:21Z",
+  "sns": {
+    "x": "[Wifinote] v1.10.0 — 단일 WiFi Note 화면과 /wifinotes·/my URL 정리를 담은 v1.10.0이 공개되었습니다. 대시보드 통계 카드와 최근 목록의 템플릿 상세 표시도 더 간결해졌습니다.",
+    "linkedin": "[Wifinote] v1.10.0 — 저장 노트를 WiFi Note 화면으로 통합하고 /wifinotes, /my URL 체계를 도입한 v1.10.0이 공개되었습니다. 대시보드의 통계 카드와 최근 목록의 템플릿 상세 표시도 함께 다듬었습니다."
+  },
+  "url": "https://news.repl.net/wifinote/v1.10.0/"
+}
