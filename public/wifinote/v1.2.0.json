@@ -1,0 +1,14 @@
+{
+  "service": "Wifinote",
+  "slug": "wifinote",
+  "version": "v1.2.0",
+  "title": "Wifinote v1.2.0 릴리스 — Docker 배포 지원과 Coolify 자동 배포 워크플로 추가",
+  "summary": "Docker 이미지 빌드와 환경 변수 복호화 엔트리포인트, Coolify 릴리스 배포 워크플로를 담은 v1.2.0이 공개되었습니다.",
+  "body": "Wifinote v1.2.0이 공개되었습니다.\n\n이번 릴리스에서는 Docker 기반 배포를 지원하는 Dockerfile과 엔트리포인트 스크립트가 추가되었습니다.\n\n엔트리포인트 스크립트는 암호화된 환경 변수 파일을 복호화해 애플리케이션 실행에 사용하며, 복호화 후 파일을 정리합니다.\n\nDocker 이미지에는 Redis 확장이 포함되고 헬스체크 설정이 정비되었습니다.\n\nDocker Compose는 이미지 빌드 시 Nova 자격 증명을 선택적으로 사용하도록 변경되었고, 워커 서비스의 빌드 설정이 보완되었습니다.\n\n애플리케이션 부트스트랩에는 프록시 신뢰 설정이 추가되었습니다.\n\n사용하지 않는 미들웨어와 PDF 생성기 클래스가 제거되고 Telescope 프로바이더 등록이 정리되었습니다.\n\n마이그레이션 파일의 불필요한 컬럼 위치 지정 구문도 제거되었습니다.\n\n릴리스 배포를 Coolify로 자동화하는 GitHub Actions 워크플로가 추가되었습니다.\n\n설정 문서의 민감 정보 자리표시자도 갱신되었습니다.",
+  "date": "2026-09-22T04:34:16Z",
+  "sns": {
+    "x": "[Wifinote] v1.2.0 — Docker 배포 지원과 Coolify 자동 배포 워크플로를 담은 v1.2.0이 공개되었습니다. 암호화된 환경 변수 복호화 엔트리포인트와 Redis 확장, 헬스체크 설정도 함께 정비했습니다.",
+    "linkedin": "[Wifinote] v1.2.0 — Docker 기반 배포를 지원하는 Dockerfile과 환경 변수 복호화 엔트리포인트가 추가되었습니다. Docker Compose의 Nova 자격 증명 선택화와 워커 빌드 설정 보완, 프록시 신뢰 설정, Coolify 릴리스 배포 워크플로까지 포함한 v1.2.0을 공개합니다."
+  },
+  "url": "https://news.repl.net/wifinote/v1.2.0/"
+}

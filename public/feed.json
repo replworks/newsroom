@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.2.0",
+    "title": "Wifinote v1.2.0 릴리스 — Docker 배포 지원과 Coolify 자동 배포 워크플로 추가",
+    "summary": "Docker 이미지 빌드와 환경 변수 복호화 엔트리포인트, Coolify 릴리스 배포 워크플로를 담은 v1.2.0이 공개되었습니다.",
+    "date": "2026-09-22T04:34:16Z",
+    "url": "https://news.repl.net/wifinote/v1.2.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.1.0",
     "title": "Wifinote v1.1.0 릴리스 — 소셜 로그인, 이메일 인증, 새 템플릿 추가",
     "summary": "Google·Kakao 소셜 로그인과 이메일 인증, 비공개 첨부파일 저장, 새 와이파이 안내판 템플릿을 담은 v1.1.0이 공개되었습니다.",
