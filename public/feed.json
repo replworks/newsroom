@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.5.0",
+    "title": "Wifinote v1.5.0 릴리스 — 템플릿 팩 가져오기와 동적 이미지 렌더링 추가",
+    "summary": "템플릿 팩 가져오기 기능과 이미지 포지 서비스 연동을 담은 v1.5.0이 공개되었습니다.",
+    "date": "2026-10-10T13:54:08Z",
+    "url": "https://news.repl.net/wifinote/v1.5.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.4.0",
     "title": "Wifinote v1.4.0 릴리스 — 푸터와 이용약관 문구 정비",
     "summary": "푸터와 이용약관의 문구를 더 정확하고 명확하게 다듬은 v1.4.0이 공개되었습니다.",
