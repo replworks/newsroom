@@ -1,0 +1,14 @@
+{
+  "service": "Wifinote",
+  "slug": "wifinote",
+  "version": "v1.12.0",
+  "title": "Wifinote v1.12.0 릴리스 — FrankenPHP·PHP 8.5 기반 도커 이미지와 Coolify 릴리스 배포",
+  "summary": "도커 이미지를 FrankenPHP와 PHP 8.5로 전환하고, Coolify 릴리스 워크플로로 배포를 자동화한 v1.12.0이 공개되었습니다.",
+  "body": "Wifinote v1.12.0이 공개되었습니다.\n\n이번 릴리스에서는 도커 이미지가 FrankenPHP와 PHP 8.5를 기반으로 동작하도록 변경되었습니다.\n\n또한 릴리스 배포가 Coolify 릴리스 워크플로를 통해 이루어지도록 CI 구성이 정비되었습니다.\n\n도커 이미지 기반이 바뀐 만큼 기존 환경에서 운영 중이라면 배포 전 동작을 확인하시기 바랍니다.",
+  "date": "2026-12-05T18:54:42Z",
+  "sns": {
+    "x": "[Wifinote] v1.12.0 — 도커 이미지를 FrankenPHP·PHP 8.5 기반으로 전환하고 Coolify 릴리스 워크플로로 배포를 자동화했습니다.",
+    "linkedin": "[Wifinote] v1.12.0 — 도커 이미지를 FrankenPHP와 PHP 8.5 기반으로 전환하고, Coolify 릴리스 워크플로를 통해 릴리스 배포가 이루어지도록 CI 구성을 정비했습니다."
+  },
+  "url": "https://news.repl.net/wifinote/v1.12.0/"
+}

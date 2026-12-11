@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.12.0",
+    "title": "Wifinote v1.12.0 릴리스 — FrankenPHP·PHP 8.5 기반 도커 이미지와 Coolify 릴리스 배포",
+    "summary": "도커 이미지를 FrankenPHP와 PHP 8.5로 전환하고, Coolify 릴리스 워크플로로 배포를 자동화한 v1.12.0이 공개되었습니다.",
+    "date": "2026-12-05T18:54:42Z",
+    "url": "https://news.repl.net/wifinote/v1.12.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.11.0",
     "title": "Wifinote v1.11.0 릴리스 — 템플릿 검색과 대시보드·주문 관리 개선",
     "summary": "헤더와 갤러리에서 템플릿을 검색하고, 대시보드 통계 카드와 미결제 주문 재결제·취소를 지원하는 v1.11.0이 공개되었습니다.",
