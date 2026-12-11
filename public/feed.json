@@ -29,6 +29,15 @@
   {
     "service": "이미지포지",
     "slug": "imageforge",
+    "version": "v1.3.0",
+    "title": "이미지포지 v1.3.0 릴리스 — Vite 개발 서버 연동과 Astro 통합 추가",
+    "summary": "Vite 개발 서버에서 if.repl.test 도메인 사용을 허용하고, 생태계 통합으로 Astro를 추가한 v1.3.0이 공개되었습니다.",
+    "date": "2026-10-20T11:35:00Z",
+    "url": "https://news.repl.net/imageforge/v1.3.0/"
+  },
+  {
+    "service": "이미지포지",
+    "slug": "imageforge",
     "version": "v1.2.0",
     "title": "이미지포지 v1.2.0 릴리스 — 운영자 콘솔 프리픽스 모드 연결과 로컬 개발 도구 추가",
     "summary": "운영자 콘솔에서 프리픽스 모드를 사용할 수 있게 연결하고, /purge 콘솔 테스트용 로컬 개발 도구와 README 미리보기 이미지를 추가한 v1.2.0이 공개되었습니다.",

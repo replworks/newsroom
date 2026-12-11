@@ -1,0 +1,14 @@
+{
+  "service": "이미지포지",
+  "slug": "imageforge",
+  "version": "v1.3.0",
+  "title": "이미지포지 v1.3.0 릴리스 — Vite 개발 서버 연동과 Astro 통합 추가",
+  "summary": "Vite 개발 서버에서 if.repl.test 도메인 사용을 허용하고, 생태계 통합으로 Astro를 추가한 v1.3.0이 공개되었습니다.",
+  "body": "이미지포지 v1.3.0이 공개되었습니다.\n\n이번 릴리스에서는 Vite 개발 서버에서 if.repl.test 도메인을 사용할 수 있도록 허용했습니다.\n\n또한 생태계 통합의 일환으로 Astro 지원이 추가되었습니다.\n\n이번 릴리스부터 새 기여자가 합류했습니다.",
+  "date": "2026-10-20T11:35:00Z",
+  "sns": {
+    "x": "[이미지포지] v1.3.0 — Vite 개발 서버에서 if.repl.test 사용을 허용하고 Astro 통합을 추가했습니다.",
+    "linkedin": "[이미지포지] v1.3.0 — Vite 개발 서버에서 if.repl.test 도메인 사용을 허용하고, 생태계 통합으로 Astro 지원을 추가했습니다. 새 기여자도 함께 합류했습니다."
+  },
+  "url": "https://news.repl.net/imageforge/v1.3.0/"
+}
