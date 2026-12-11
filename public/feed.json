@@ -200,6 +200,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.11.0",
+    "title": "Repl.net v2.11.0 릴리스 — 버튼 스타일 정비와 프롬프트 관리 기능 강화",
+    "summary": "버튼 스타일을 일관되게 다듬고 프롬프트 관리 기능을 강화한 Repl.net v2.11.0이 공개되었습니다.",
+    "date": "2026-10-03T19:12:45Z",
+    "url": "https://news.repl.net/repl-net/v2.11.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.10.0",
     "title": "Repl.net v2.10.0 릴리스 — 사이트맵과 내비게이션 링크를 개선한 푸터 레이아웃",
     "summary": "푸터의 사이트맵과 내비게이션 링크 구조를 개선해 사이트 탐색을 더 쉽게 만든 Repl.net v2.10.0이 공개되었습니다.",
