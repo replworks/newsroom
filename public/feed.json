@@ -567,6 +567,15 @@
     "url": "https://news.repl.net/wifinote/v1.0.0/"
   },
   {
+    "service": "메뉴얼프레스(Manualpress)",
+    "slug": "manualpress",
+    "version": "v0.5.0",
+    "title": "메뉴얼프레스 v0.5.0 릴리스 — 개선 사항 반영",
+    "summary": "다양한 개선 사항을 담아 메뉴얼프레스 v0.5.0이 공개되었습니다.",
+    "date": "2026-07-15T06:21:49Z",
+    "url": "https://news.repl.net/manualpress/v0.5.0/"
+  },
+  {
     "service": "Repl.net",
     "slug": "repl-net",
     "version": "v2.3.0",

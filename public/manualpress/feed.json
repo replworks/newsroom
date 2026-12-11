@@ -2,6 +2,15 @@
   {
     "service": "메뉴얼프레스(Manualpress)",
     "slug": "manualpress",
+    "version": "v0.5.0",
+    "title": "메뉴얼프레스 v0.5.0 릴리스 — 개선 사항 반영",
+    "summary": "다양한 개선 사항을 담아 메뉴얼프레스 v0.5.0이 공개되었습니다.",
+    "date": "2026-07-15T06:21:49Z",
+    "url": "https://news.repl.net/manualpress/v0.5.0/"
+  },
+  {
+    "service": "메뉴얼프레스(Manualpress)",
+    "slug": "manualpress",
     "version": "v0.4.0",
     "title": "메뉴얼프레스 v0.4.0 릴리스 — APP_URL·ORIGINAL_URL 동작 개선과 default_doc 버그 수정",
     "summary": "APP_URL과 ORIGINAL_URL의 동작을 다듬고 default_doc 관련 버그를 고쳤으며 Replacer 정리를 반영한 메뉴얼프레스 v0.4.0이 공개되었습니다.",
