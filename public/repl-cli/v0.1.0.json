@@ -1,0 +1,14 @@
+{
+  "service": "Repl cli",
+  "slug": "repl-cli",
+  "version": "v0.1.0",
+  "title": "Repl cli v0.1.0 릴리스 — REPL CLI 앱과 init 템플릿 복사, Go 릴리스 파이프라인 도입",
+  "summary": "REPL CLI 앱을 신규 생성하고 init 명령 실행 시 템플릿을 복사하며 Go 기반 릴리스 배포를 구성한 Repl cli v0.1.0이 공개되었습니다.",
+  "body": "Repl cli v0.1.0이 공개되었습니다.\n\n이번 릴리스에서는 REPL CLI 앱을 새로 만들었습니다.\n\n`init` 명령을 실행할 때 템플릿을 복사하도록 추가했습니다.\n\nGo 기반 릴리스 배포 환경을 구성했습니다.\n\n첫 릴리스인 만큼 앞으로의 개선을 기대해 주시기 바랍니다.",
+  "date": "2026-07-02T12:45:56Z",
+  "sns": {
+    "x": "[Repl cli] v0.1.0 — REPL CLI 앱과 init 템플릿 복사, Go 릴리스 파이프라인을 담은 첫 릴리스가 공개되었습니다.",
+    "linkedin": "[Repl cli] v0.1.0 — REPL CLI 앱을 신규 생성하고 init 명령 실행 시 템플릿을 복사하며 Go 기반 릴리스 배포를 구성한 첫 릴리스가 공개되었습니다."
+  },
+  "url": "https://news.repl.net/repl-cli/v0.1.0/"
+}

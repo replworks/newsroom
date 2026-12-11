@@ -612,6 +612,15 @@
     "url": "https://news.repl.net/manualpress/v0.5.0/"
   },
   {
+    "service": "Repl cli",
+    "slug": "repl-cli",
+    "version": "v0.1.0",
+    "title": "Repl cli v0.1.0 릴리스 — REPL CLI 앱과 init 템플릿 복사, Go 릴리스 파이프라인 도입",
+    "summary": "REPL CLI 앱을 신규 생성하고 init 명령 실행 시 템플릿을 복사하며 Go 기반 릴리스 배포를 구성한 Repl cli v0.1.0이 공개되었습니다.",
+    "date": "2026-07-02T12:45:56Z",
+    "url": "https://news.repl.net/repl-cli/v0.1.0/"
+  },
+  {
     "service": "Repl.net",
     "slug": "repl-net",
     "version": "v2.3.0",
