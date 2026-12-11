@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.9.0",
+    "title": "Repl.net v2.9.0 릴리스 — 용어를 한국어로 정리하고 문서·컴포넌트 명확성 개선",
+    "summary": "대화형 AI·실행형 AI 용어를 한국어로 통일하고, 프로젝트 용어에 맞춰 문서와 컴포넌트의 명확성을 높인 Repl.net v2.9.0이 공개되었습니다.",
+    "date": "2026-10-02T18:11:23Z",
+    "url": "https://news.repl.net/repl-net/v2.9.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.8.0",
     "title": "Repl.net v2.8.0 릴리스 — SVG 로고 적용과 프롬프트 라이브러리 추가",
     "summary": "헤더와 푸터의 로고 자리표시자를 SVG 로고로 교체하고, 프롬프트 라이브러리와 카드 컴포넌트, 도구 문서를 개편한 Repl.net v2.8.0이 공개되었습니다.",
