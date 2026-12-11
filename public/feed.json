@@ -2,6 +2,15 @@
   {
     "service": "Shipcast",
     "slug": "shipcast",
+    "version": "v0.3.0",
+    "title": "Shipcast v0.3.0 릴리스 — 서비스별 자동 발행과 기존 릴리스 가져오기, 마케팅 랜딩 페이지 추가",
+    "summary": "생성된 초안의 서비스별 자동 발행, 기존 릴리스 가져오기와 진행률 표시, 루트 URL 마케팅 랜딩 페이지, 저장소 선택 시 서비스 폼 자동 채우기를 담은 v0.3.0이 공개되었습니다.",
+    "date": "2026-12-11T04:33:28Z",
+    "url": "https://news.repl.net/shipcast/v0.3.0/"
+  },
+  {
+    "service": "Shipcast",
+    "slug": "shipcast",
     "version": "v0.2.0",
     "title": "Shipcast v0.2.0 릴리스 — 릴리스 수신부터 뉴스룸 발행, 운영자 실험·회귀 게이트까지",
     "summary": "GitHub App 릴리스 이벤트 수신, 초안 생성·검토·발행·발행 취소, 자체 뉴스룸 발행, 운영자용 평가·비교·회귀 게이트를 갖춘 v0.2.0이 공개되었습니다.",
