@@ -54,6 +54,15 @@
     "url": "https://news.repl.net/re-mail/v0.1.0/"
   },
   {
+    "service": "메뉴얼프레스(Manualpress)",
+    "slug": "manualpress",
+    "version": "v0.10.0",
+    "title": "메뉴얼프레스 v0.10.0 릴리스 — 언어별 재빌드 메뉴와 빌드 언어·저장소 표시, PHP 8.5·FrankenPHP 전환",
+    "summary": "빌드 기록 화면에 언어별 재빌드 메뉴와 빌드의 언어·저장소 표시를 추가하고, PHP 8.5와 FrankenPHP 서빙, 보안 업데이트, 병렬 테스트 대응을 담은 메뉴얼프레스 v0.10.0이 공개되었습니다.",
+    "date": "2026-12-05T19:50:47Z",
+    "url": "https://news.repl.net/manualpress/v0.10.0/"
+  },
+  {
     "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.12.0",
