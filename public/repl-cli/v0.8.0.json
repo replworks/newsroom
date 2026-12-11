@@ -1,0 +1,14 @@
+{
+  "service": "Repl cli",
+  "slug": "repl-cli",
+  "version": "v0.8.0",
+  "title": "Repl cli v0.8.0 릴리스 — repl next와 repl show로 필요한 정의만 골라 읽는 범위 한정 문서 조회 도입",
+  "summary": "다음 작업과 그 작업이 참조하는 식별자의 정의 발췌만 출력하는 repl next와, 지정한 식별자의 정의를 보여주는 repl show가 추가된 Repl cli v0.8.0이 공개되었습니다.",
+  "body": "Repl cli v0.8.0이 공개되었습니다.\n\n이번 릴리스에서는 에이전트가 권위 문서 전체를 읽지 않고 작업에 필요한 정의만 읽을 수 있도록 범위 한정 문서 조회 기능이 추가되었습니다.\n\n- repl next: 다음 작업의 정의 발췌와 그 작업이 참조하는 식별자의 정의 발췌를 출력합니다.\n- repl show: 지정한 식별자의 정의 발췌를 출력합니다.\n- 두 명령의 동작 사양이 문서로 명시되었습니다.\n\n이제 에이전트는 repl next로 다음 작업과 참조 정의를 한 번에 확인하고, 추가로 필요한 식별자는 repl show로 조회할 수 있습니다.",
+  "date": "2026-11-18T20:26:26Z",
+  "sns": {
+    "x": "[Repl cli] v0.8.0 — repl next와 repl show로 필요한 정의만 골라 읽는 범위 한정 문서 조회가 추가되었습니다. 다음 작업과 참조 정의를 한 번에 확인하고, 추가 식별자는 repl show로 조회하세요.",
+    "linkedin": "[Repl cli] v0.8.0 — repl next와 repl show로 필요한 정의만 골라 읽는 범위 한정 문서 조회가 추가되었습니다. repl next는 다음 작업의 정의 발췌와 참조 식별자의 정의 발췌를 출력하고, repl show는 지정한 식별자의 정의를 보여줍니다. 에이전트가 권위 문서 전체를 읽지 않아도 되도록 돕습니다."
+  },
+  "url": "https://news.repl.net/repl-cli/v0.8.0/"
+}
