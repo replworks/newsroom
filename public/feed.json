@@ -1,47 +1,11 @@
 [
   {
-    "service": "laravel-portone",
-    "slug": "laravel-portone",
-    "version": "v0.8.0",
-    "title": "laravel-portone v0.8.0 — 구독과 빌링키 등록 스텁 출시",
-    "summary": "빌링키 기반 구독, 갱신·재시도·만료 처리, Blade/Inertia React 빌링키 등록 스텁을 추가한 v0.8.0입니다.",
-    "date": "2026-11-17T20:20:46Z",
-    "url": "https://news.repl.net/laravel-portone/v0.8.0/"
-  },
-  {
-    "service": "laravel-portone",
-    "slug": "laravel-portone",
-    "version": "v0.6.0",
-    "title": "laravel-portone v0.6.0 — 모바일 PG 창을 위한 단일 리다이렉트 결제 흐름",
-    "summary": "PC와 모바일에서 하나의 리다이렉트 흐름으로 PortOne 결제 창을 여는 체크아웃 스텁을 도입한 v0.6.0입니다.",
-    "date": "2026-10-16T22:16:20Z",
-    "url": "https://news.repl.net/laravel-portone/v0.6.0/"
-  },
-  {
-    "service": "laravel-portone",
-    "slug": "laravel-portone",
-    "version": "v0.4.0",
-    "title": "laravel-portone v0.4.0 — 웹훅 결제 이벤트와 결제 ID 기반 완료 처리 추가",
-    "summary": "웹훅 결제 이벤트, 결제 ID만으로 완료 처리하는 서비스, 업그레이드에 안전한 마이그레이션 게시를 추가한 v0.4.0입니다.",
-    "date": "2026-10-15T16:28:24Z",
-    "url": "https://news.repl.net/laravel-portone/v0.4.0/"
-  },
-  {
-    "service": "laravel-portone",
-    "slug": "laravel-portone",
-    "version": "v0.2.0",
-    "title": "laravel-portone v0.2.0 — 방치된 결제 만료·정리와 체크아웃 스텁 개선",
-    "summary": "방치된 PENDING 결제를 PortOne 조회로 만료 처리하고, 만료 기록을 보존 기간 후 정리하는 기능과 Workbench 샘플 쇼핑몰을 추가한 v0.2.0입니다.",
-    "date": "2026-10-14T13:10:27Z",
-    "url": "https://news.repl.net/laravel-portone/v0.2.0/"
-  },
-  {
-    "service": "laravel-portone",
-    "slug": "laravel-portone",
-    "version": "v0.1.0",
-    "title": "laravel-portone v0.1.0 — PortOne V2 단일 결제 패키지 첫 공개",
-    "summary": "Laravel에서 PortOne V2 단일 결제를 Cashier 스타일로 다루는 패키지의 첫 릴리스입니다.",
-    "date": "2026-10-13T16:03:15Z",
-    "url": "https://news.repl.net/laravel-portone/v0.1.0/"
+    "service": "Wifinote",
+    "slug": "wifinote",
+    "version": "v1.0.0",
+    "title": "Wifinote v1.0.0 정식 릴리스 — 와이파이 QR 노트를 만들고 인쇄하세요",
+    "summary": "와이파이 접속용 QR 노트를 생성·미리보기·PDF 다운로드·인쇄할 수 있는 Wifinote의 첫 정식 버전이 공개되었습니다.",
+    "date": "2026-08-28T14:11:52Z",
+    "url": "https://news.repl.net/wifinote/v1.0.0/"
   }
 ]
