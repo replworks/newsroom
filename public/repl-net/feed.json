@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.21.0",
+    "title": "Repl.net v2.21.0 릴리스 — GoogleTag 인자 처리 수정, TECH_STACK_PROMPT 구조 개선",
+    "summary": "GoogleTag 컴포넌트의 gtag 함수 인자 처리 오류를 바로잡고, TECH_STACK_PROMPT에 단계 구조와 규칙을 더 명확히 담은 Repl.net v2.21.0이 공개되었습니다.",
+    "date": "2026-10-13T03:03:48Z",
+    "url": "https://news.repl.net/repl-net/v2.21.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.20.0",
     "title": "Repl.net v2.20.0 릴리스 — 쇼케이스에 ImageForge 추가, ClayTube 정리",
     "summary": "쇼케이스에 ImageForge 프로젝트와 관련 문서를 추가하고 ClayTube 프로젝트 및 관련 문서를 제거한 Repl.net v2.20.0이 공개되었습니다.",
