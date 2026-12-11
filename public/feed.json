@@ -200,6 +200,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.5.0",
+    "title": "Repl.net v2.5.0 릴리스 — 최신 UI와 명확해진 콘텐츠",
+    "summary": "UI 컴포넌트와 레이아웃을 현대적으로 개편하고 콘텐츠와 제목을 명확하게 다듬은 Repl.net v2.5.0이 공개되었습니다.",
+    "date": "2026-10-02T10:59:33Z",
+    "url": "https://news.repl.net/repl-net/v2.5.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.4.0",
     "title": "Repl.net v2.4.0 릴리스 — 문서 정비와 사이트 콘텐츠 개편",
     "summary": "README 구조를 정리하고 구현 준비도·기술 스택 프롬프트를 추가한 Repl.net v2.4.0이 공개되었습니다.",
