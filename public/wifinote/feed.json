@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.4.0",
+    "title": "Wifinote v1.4.0 릴리스 — 푸터와 이용약관 문구 정비",
+    "summary": "푸터와 이용약관의 문구를 더 정확하고 명확하게 다듬은 v1.4.0이 공개되었습니다.",
+    "date": "2026-09-30T17:08:02Z",
+    "url": "https://news.repl.net/wifinote/v1.4.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.3.0",
     "title": "Wifinote v1.3.0 릴리스 — 약관 페이지 개편 및 마케팅 수신 동의 기능 추가",
     "summary": "법적 고지 페이지를 정비하고 마케팅 정보 수신 동의 기능을 더한 v1.3.0이 공개되었습니다.",
