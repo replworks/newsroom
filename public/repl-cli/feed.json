@@ -2,6 +2,15 @@
   {
     "service": "Repl cli",
     "slug": "repl-cli",
+    "version": "v0.3.0",
+    "title": "Repl cli v0.3.0 릴리스 — 에이전트 모드별 ask-human 스크립트 관리와 재사용 가능한 CI 워크플로 도입",
+    "summary": "init·sync에서 선택한 문서 모드에 따라 ask-human 헬퍼 스크립트를 설치·제거하고, CI 워크플로를 재사용 가능하게 만들고 크로스 컴파일 검사를 추가한 Repl cli v0.3.0이 공개되었습니다.",
+    "date": "2026-10-20T18:27:06Z",
+    "url": "https://news.repl.net/repl-cli/v0.3.0/"
+  },
+  {
+    "service": "Repl cli",
+    "slug": "repl-cli",
     "version": "v0.2.0",
     "title": "Repl cli v0.2.0 릴리스 — init·status·check·sync 명령과 AGENTS.md 문서 선택 도입",
     "summary": "프로젝트 초기화와 작업 진행 보고, 규칙 검사, 정본 AGENTS.md 동기화를 제공하고 init·sync에서 문서를 선택할 수 있는 Repl cli v0.2.0이 공개되었습니다.",
