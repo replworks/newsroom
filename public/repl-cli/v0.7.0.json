@@ -1,0 +1,14 @@
+{
+  "service": "Repl cli",
+  "slug": "repl-cli",
+  "version": "v0.7.0",
+  "title": "Repl cli v0.7.0 릴리스 — 모든 명령에 --json 출력 추가와 중복 정의·미해결 참조 검사 규칙 도입",
+  "summary": "모든 명령에 JSON 출력 옵션을 추가하고, check에 중복 정의와 미해결 참조를 검사하는 두 가지 규칙을 더한 Repl cli v0.7.0이 공개되었습니다.",
+  "body": "Repl cli v0.7.0이 공개되었습니다.\n\n이번 릴리스에서는 `repl check`가 중복 정의 규칙과 미해결 참조 규칙을 새로 검사합니다.\n\n중복 정의 규칙은 PRODUCT_SPEC.md에서 FR, EL, ERR, AC 식별자가 두 줄 이상에서 정의되거나 ARCHITECTURE.md에서 C 식별자가 두 줄 이상에서 정의된 경우를 위반으로 보고합니다.\n\n미해결 참조 규칙은 TASKS.md에 등장하는 FR, EL, ERR, AC, C 식별자가 해당 정의 문서에 정의되어 있지 않은 경우를 위반으로 보고합니다.\n\n또한 프로젝트에 Agent Skills가 추가되었습니다.\n\n모든 명령이 `--json` 옵션을 지원하여, 텍스트 줄 대신 한 줄짜리 JSON 객체를 출력합니다.\n\n`--json`을 주어도 종료 코드는 텍스트 출력 때와 동일하게 유지됩니다.",
+  "date": "2026-11-18T19:28:10Z",
+  "sns": {
+    "x": "[Repl cli] v0.7.0 — 모든 명령에 --json 출력 추가와 중복 정의·미해결 참조 검사 규칙 도입. repl check가 중복 정의와 미해결 참조를 새로 검사하고, 모든 명령이 한 줄짜리 JSON 객체를 출력하는 --json 옵션을 지원합니다.",
+    "linkedin": "[Repl cli] v0.7.0 — 모든 명령에 --json 출력 추가와 중복 정의·미해결 참조 검사 규칙 도입. repl check가 중복 정의 규칙과 미해결 참조 규칙을 새로 검사하며, 모든 명령이 --json 옵션으로 한 줄짜리 JSON 객체를 출력합니다. --json 사용 시에도 종료 코드는 동일하게 유지됩니다."
+  },
+  "url": "https://news.repl.net/repl-cli/v0.7.0/"
+}
