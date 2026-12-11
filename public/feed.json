@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.9.0",
+    "title": "Wifinote v1.9.0 릴리스 — laravel-portone v0.6 업그레이드",
+    "summary": "PortOne 연동 패키지를 v0.6으로 올린 v1.9.0이 공개되었습니다.",
+    "date": "2026-10-16T22:28:09Z",
+    "url": "https://news.repl.net/wifinote/v1.9.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.8.0",
     "title": "Wifinote v1.8.0 릴리스 — 홈·템플릿·결제 화면 반응형 레이아웃 개선",
     "summary": "홈 WiFi 노트 폼과 템플릿 갤러리·상세, 결제 화면, 주문 내역, 내비게이션과 푸터의 레이아웃을 다듬은 v1.8.0이 공개되었습니다.",
