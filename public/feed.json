@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.11.0",
+    "title": "Wifinote v1.11.0 릴리스 — 템플릿 검색과 대시보드·주문 관리 개선",
+    "summary": "헤더와 갤러리에서 템플릿을 검색하고, 대시보드 통계 카드와 미결제 주문 재결제·취소를 지원하는 v1.11.0이 공개되었습니다.",
+    "date": "2026-10-18T13:23:08Z",
+    "url": "https://news.repl.net/wifinote/v1.11.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.10.0",
     "title": "Wifinote v1.10.0 릴리스 — 단일 WiFi Note 화면과 /wifinotes·/my URL 정리",
     "summary": "저장 노트를 WiFi Note 화면으로 통합하고 /wifinotes, /my URL 체계를 도입한 v1.10.0이 공개되었습니다.",
