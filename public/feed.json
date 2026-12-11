@@ -650,6 +650,15 @@
   {
     "service": "메뉴얼프레스(Manualpress)",
     "slug": "manualpress",
+    "version": "v0.3.0",
+    "title": "메뉴얼프레스 v0.3.0 릴리스 — 설정 개편과 set 명령, HTML 치환기 추가",
+    "summary": "설정 구조를 개편하고 기본 버전·문서를 지정하는 set 명령과 추가 HTML 치환기를 도입한 메뉴얼프레스 v0.3.0이 공개되었습니다.",
+    "date": "2024-04-06T14:11:54Z",
+    "url": "https://news.repl.net/manualpress/v0.3.0/"
+  },
+  {
+    "service": "메뉴얼프레스(Manualpress)",
+    "slug": "manualpress",
     "version": "v0.2.0",
     "title": "메뉴얼프레스 v0.2.0 릴리스 — 배지 표시와 선택 메뉴 강조, composer 제안 패키지 추가",
     "summary": "배지 표시, 선택된 내비게이션 항목 전용 뷰, composer.json 제안 패키지 정보를 담아 메뉴얼프레스 v0.2.0이 공개되었습니다.",
