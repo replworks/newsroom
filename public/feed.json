@@ -646,5 +646,14 @@
     "summary": "Astro와 Tailwind CSS 기반으로 홈·WHY 페이지, 매니페스토·명세·워크플로 문서, 쇼케이스와 검색 기능을 갖춘 Repl.net 공식 웹사이트 v1.0.0이 공개되었습니다.",
     "date": "2026-06-07T10:01:14Z",
     "url": "https://news.repl.net/repl-net/v1.0.0/"
+  },
+  {
+    "service": "메뉴얼프레스(Manualpress)",
+    "slug": "manualpress",
+    "version": "v0.1.0",
+    "title": "메뉴얼프레스 v0.1.0 릴리스 — 첫 공개 버전",
+    "summary": "개발 환경 구성부터 검색 바와 버전 기능, 문서 정리 명령까지 담아 메뉴얼프레스 v0.1.0이 첫 선을 보였습니다.",
+    "date": "2024-04-05T11:45:30Z",
+    "url": "https://news.repl.net/manualpress/v0.1.0/"
   }
 ]
