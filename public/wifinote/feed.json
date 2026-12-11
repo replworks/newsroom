@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.7.0",
+    "title": "Wifinote v1.7.0 릴리스 — PortOne 결제 기반 유료 템플릿 구매 기능 도입",
+    "summary": "유료 템플릿의 장바구니·결제·영수증·환불까지 T-030~T-036 작업을 완료하고 푸터에 통신판매업 신고번호를 더한 v1.7.0이 공개되었습니다.",
+    "date": "2026-10-16T10:01:04Z",
+    "url": "https://news.repl.net/wifinote/v1.7.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.6.0",
     "title": "Wifinote v1.6.0 릴리스 — Laravel 13 기반 재구축과 T-001~T-029 기능 완성",
     "summary": "Laravel 13으로 기반을 새로 세우고 템플릿 갤러리부터 문의·주문·설정까지 T-001~T-029 작업을 마친 v1.6.0이 공개되었습니다.",
