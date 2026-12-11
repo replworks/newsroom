@@ -27,6 +27,15 @@
     "url": "https://news.repl.net/wifinote/v1.12.0/"
   },
   {
+    "service": "이미지포지",
+    "slug": "imageforge",
+    "version": "v1.2.0",
+    "title": "이미지포지 v1.2.0 릴리스 — 운영자 콘솔 프리픽스 모드 연결과 로컬 개발 도구 추가",
+    "summary": "운영자 콘솔에서 프리픽스 모드를 사용할 수 있게 연결하고, /purge 콘솔 테스트용 로컬 개발 도구와 README 미리보기 이미지를 추가한 v1.2.0이 공개되었습니다.",
+    "date": "2026-10-19T03:41:27Z",
+    "url": "https://news.repl.net/imageforge/v1.2.0/"
+  },
+  {
     "service": "와이파이 노트",
     "slug": "wifinote",
     "version": "v1.11.0",
