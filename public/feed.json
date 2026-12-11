@@ -2,6 +2,15 @@
   {
     "service": "Wifinote",
     "slug": "wifinote",
+    "version": "v1.8.0",
+    "title": "Wifinote v1.8.0 릴리스 — 홈·템플릿·결제 화면 반응형 레이아웃 개선",
+    "summary": "홈 WiFi 노트 폼과 템플릿 갤러리·상세, 결제 화면, 주문 내역, 내비게이션과 푸터의 레이아웃을 다듬은 v1.8.0이 공개되었습니다.",
+    "date": "2026-10-16T21:06:21Z",
+    "url": "https://news.repl.net/wifinote/v1.8.0/"
+  },
+  {
+    "service": "Wifinote",
+    "slug": "wifinote",
     "version": "v1.7.0",
     "title": "Wifinote v1.7.0 릴리스 — PortOne 결제 기반 유료 템플릿 구매 기능 도입",
     "summary": "유료 템플릿의 장바구니·결제·영수증·환불까지 T-030~T-036 작업을 완료하고 푸터에 통신판매업 신고번호를 더한 v1.7.0이 공개되었습니다.",
