@@ -2,6 +2,15 @@
   {
     "service": "메뉴얼프레스(Manualpress)",
     "slug": "manualpress",
+    "version": "v0.6.0",
+    "title": "메뉴얼프레스 v0.6.0 릴리스 — Laravel 13 기반 허브와 사이트 렌더링 전면 도입",
+    "summary": "레거시 CLI를 Laravel 13 프로젝트 기반으로 교체하고 GitHub 로그인, 프로젝트 관리, 빌드 파이프라인, 사이트 렌더링, 배포 자동화까지 담은 메뉴얼프레스 v0.6.0이 공개되었습니다.",
+    "date": "2026-10-27T14:08:40Z",
+    "url": "https://news.repl.net/manualpress/v0.6.0/"
+  },
+  {
+    "service": "메뉴얼프레스(Manualpress)",
+    "slug": "manualpress",
     "version": "v0.5.0",
     "title": "메뉴얼프레스 v0.5.0 릴리스 — 개선 사항 반영",
     "summary": "다양한 개선 사항을 담아 메뉴얼프레스 v0.5.0이 공개되었습니다.",
