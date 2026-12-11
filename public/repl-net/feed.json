@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.36.0",
+    "title": "Repl.net v2.36.0 릴리스 — README 배포 배지 교체와 PR 병합 CI 확인 절차 문서화",
+    "summary": "README의 배포 배지를 Cloudflare로 바꾸고, 에이전트 문서에 PR 병합 전 CI 확인 절차를 추가한 Repl.net v2.36.0이 공개되었습니다.",
+    "date": "2026-11-24T17:05:36Z",
+    "url": "https://news.repl.net/repl-net/v2.36.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.35.0",
     "title": "Repl.net v2.35.0 릴리스 — 에이전트가 작업에 필요한 문서만 읽도록 안내",
     "summary": "에이전트 문서에서 repl next와 repl show로 작업에 필요한 부분만 읽도록 안내를 추가한 Repl.net v2.35.0이 공개되었습니다.",
