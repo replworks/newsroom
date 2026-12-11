@@ -2,6 +2,15 @@
   {
     "service": "Repl.net",
     "slug": "repl-net",
+    "version": "v2.25.0",
+    "title": "Repl.net v2.25.0 릴리스 — Cool Restore 웹사이트 링크 추가와 부트스트랩 프롬프트 자동 실행",
+    "summary": "쇼케이스의 Cool Restore 항목에 웹사이트 링크를 더하고, 부트스트랩 프롬프트를 자동으로 실행하는 기능을 추가한 Repl.net v2.25.0이 공개되었습니다.",
+    "date": "2026-10-20T17:52:47Z",
+    "url": "https://news.repl.net/repl-net/v2.25.0/"
+  },
+  {
+    "service": "Repl.net",
+    "slug": "repl-net",
     "version": "v2.24.0",
     "title": "Repl.net v2.24.0 릴리스 — Herd 도메인 개발 서버 허용과 ImageForge 썸네일 추가",
     "summary": "Astro 개발 서버를 Herd 도메인으로 접근할 수 있게 하고, 쇼케이스에 ImageForge 썸네일을 추가한 Repl.net v2.24.0이 공개되었습니다.",
